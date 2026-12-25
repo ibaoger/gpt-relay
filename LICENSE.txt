@@ -1,0 +1,53 @@
+GPT中转接力 / GPTRelay
+闭源免费使用许可 / Closed-Source Free-Use License
+
+Copyright (c) 2026 ibaoger. All rights reserved except as expressly granted below.
+除以下明确授予的权利外，保留所有权利。
+
+中文
+
+1. 适用范围
+本许可适用于 ibaoger 发布并享有相应权利的 GPT中转接力（GPTRelay）专有软件。软件保持闭源；公开仓库中的说明、截图和发行文件不构成自有源码的公开或开源授权。第三方组件不受本许可取代，见第 5 条。
+
+2. 免费使用
+在遵守本许可的前提下，你可以免费从官方发行渠道下载、复制供自身使用、安装和运行软件，用于个人或商业场景。本许可不授予获得、披露、修改或再许可专有源码或专有软件的权利；适用法律另有规定或另行获得授权的除外。免费使用不包含 ChatGPT 订阅、API 额度、第三方服务或付费支持，也不承诺后续更新或永久服务。
+
+3. 分享与再分发
+允许分享官方仓库及发行版页面的链接。除适用法律允许或另有授权外，再分发软件原包、修改包，或将软件作为其他产品的一部分分发，需事先取得 ibaoger 的许可。许可的自身使用副本应保留随附的版权、许可和第三方声明。
+
+4. 公开说明与截图
+对于 ibaoger 享有相应权利的公开软件说明和截图，允许查看，并在介绍或讨论本软件时附来源合理引用，标明软件名称及官方仓库链接。不得据此暗示官方授权或背书。GitHub、Gitee 等平台根据其自身条款享有的权利不受本条限制。
+
+5. 第三方及法定权利
+第三方组件、商标和其他材料由各自权利人保留权利，并按其各自许可及适用规则提供。请保留并遵守随附的 THIRD_PARTY_NOTICES.md 和 licenses/ 中的声明。本许可不限制第三方许可或适用法律已经赋予你的权利，也不为专有软件引入 MIT 等开源许可。
+
+6. 按现状提供
+在适用法律允许的范围内，软件按现状提供，不保证持续可用、无错误、适合特定用途，或与所有客户端、接口和系统兼容；不保证账号、服务或数据处理没有风险。使用者应自行选择服务、核对切换范围，并保留所需备份。本条不排除或限制依法不得排除或限制的责任或权利。
+
+官方仓库：
+https://github.com/ibaoger/gpt-relay
+https://gitee.com/ibaoger/gpt-relay
+
+English
+
+1. Scope
+This license applies to proprietary GPT中转接力 (GPTRelay) software published by ibaoger to the extent ibaoger holds the relevant rights. The software remains closed source. Public documentation, screenshots, and release files do not disclose or open-source the proprietary code. Third-party components remain subject to Section 5.
+
+2. Free use
+Subject to this license, you may download the software from official release channels, make copies for your own use, install it, and run it free of charge for personal or commercial purposes. This license grants no right to obtain, disclose, modify, or sublicense the proprietary source code or proprietary software, except as permitted by applicable law or separately authorized. Free use does not include ChatGPT subscriptions, API credits, third-party services, or paid support, and does not promise future updates or perpetual services.
+
+3. Sharing and redistribution
+You may share links to the official repositories and release pages. Unless permitted by applicable law or separately authorized, redistributing original or modified software packages, or distributing the software as part of another product, requires prior permission from ibaoger. Copies made for your own permitted use must retain the accompanying copyright, license, and third-party notices.
+
+4. Public documentation and screenshots
+For public product documentation and screenshots in which ibaoger holds the relevant rights, you may view them and reasonably quote or display them when introducing or discussing the software, with the software name and a link to an official repository as attribution. This does not permit implying official authorization or endorsement. Rights granted to platforms such as GitHub and Gitee under their own terms are unaffected.
+
+5. Third-party and statutory rights
+Third-party components, trademarks, and other materials remain the property of their respective rights holders and are provided under their own licenses and applicable rules. Retain and comply with the accompanying THIRD_PARTY_NOTICES.md and licenses/ notices. This license does not limit rights already granted by third-party licenses or applicable law and does not apply an open-source license such as MIT to the proprietary software.
+
+6. Provided as is
+To the extent permitted by applicable law, the software is provided as is, without guarantees of continued availability, absence of errors, fitness for a particular purpose, or compatibility with every client, endpoint, or system. No guarantee is made that account, service, or data handling risks are absent. Users should select their services, review the switching scope, and retain necessary backups. Nothing in this section excludes or limits liability or rights that cannot lawfully be excluded or limited.
+
+Official repositories:
+https://github.com/ibaoger/gpt-relay
+https://gitee.com/ibaoger/gpt-relay

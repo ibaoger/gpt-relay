@@ -1,0 +1,43 @@
+name: "使用咨询 / Usage question"
+description: "询问安装、切换或会话接力 / Ask about installation, switching, or continuation"
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请查看使用指南和 FAQ，并搜索现有 Issues。
+        Read the user guide and FAQ and search existing Issues first.
+
+        问题与附件均公开。不要包含 API Key、令牌、auth.json、profiles.enc、switch.enc、完整会话或恢复文件；截图先脱敏。
+        Reports and attachments are public. Do not include API keys, tokens, auth.json, profiles.enc, switch.enc, complete conversations, or recovery files. Redact screenshots first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前检查 / Before submitting"
+      options:
+        - label: "我已查看说明并移除敏感信息。 / I read the documentation and removed sensitive information."
+          required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "软件、系统与客户端版本 / App, OS, and client versions"
+      placeholder: "V1.1.4；系统与架构 / OS and architecture；ChatGPT desktop / Codex CLI version"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "问题与使用目标 / Question and intended task"
+      description: "说明你想完成什么，以及不清楚的地方。 / Explain what you want to do and which part is unclear."
+    validations:
+      required: true
+  - type: textarea
+    id: attempted
+    attributes:
+      label: "已尝试的方法与脱敏提示 / What you tried and redacted messages"
+      description: "可以附脱敏截图，不要上传原始配置、认证、会话或恢复文件。 / You may attach redacted screenshots. Do not upload original configuration, authentication, conversation, or recovery files."
+  - type: input
+    id: related
+    attributes:
+      label: "另一平台的原 Issue 链接 / Existing issue on the other platform"
+      description: "若已在 Gitee 提问，请提供原链接。 / Link the original question if already posted on Gitee."

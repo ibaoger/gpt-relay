@@ -1,0 +1,23 @@
+# Only public materials belong in this repository.
+*
+!.gitignore
+!README.md
+!README.en.md
+!LICENSE.txt
+!THIRD_PARTY_NOTICES.md
+!SUPPORT.md
+!CHANGELOG.md
+!docs/
+!docs/*.md
+!licenses/
+!licenses/*.txt
+!assets/
+!assets/screenshots/
+!assets/screenshots/windows.png
+!assets/screenshots/macos.png
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/*.yml
+!.gitee/
+!.gitee/ISSUE_TEMPLATE.zh-CN.md
+!.gitee/ISSUE_TEMPLATE.en.md

@@ -1,0 +1,74 @@
+name: "问题报告 / Bug report"
+description: "报告可复现的问题 / Report a reproducible problem"
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先搜索现有 Issues。软件闭源，文档改进也请通过 Issue 提出。
+        Thank you for reporting a problem. Search existing Issues first. The software is closed source; propose documentation improvements through Issues too.
+
+        **公开 Issue 不要包含 API Key、令牌、auth.json、profiles.enc、switch.enc、完整会话或恢复文件。截图与日志请先脱敏。**
+        **Do not post API keys, tokens, auth.json, profiles.enc, switch.enc, complete conversations, or recovery files. Redact screenshots and logs first.**
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前检查 / Before submitting"
+      options:
+        - label: "我已搜索现有问题，并已移除凭据、个人信息和会话正文。 / I searched existing issues and removed credentials, personal information, and conversation text."
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: "软件版本与包名 / App version and package"
+      placeholder: "例如 / e.g. V1.1.4, gptrelay-windows-x64.zip"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "系统版本与架构 / OS version and architecture"
+      placeholder: "例如 / e.g. Windows 11 x64, Ubuntu 22.04 x64, macOS 15 arm64"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: "客户端与版本 / Client and version"
+      placeholder: "ChatGPT desktop / Codex CLI；版本 / version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / Steps to reproduce"
+      description: "说明订阅或接口模式、批量／单条／仅配置等选项；不要粘贴密钥或真实会话。 / Include login mode and batch, single-session, or configuration-only options. Do not paste keys or real conversations."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期结果 / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际结果及脱敏错误 / Actual result and redacted error"
+      description: "保留错误提示原文，但遮挡密钥、账号、路径和会话内容。 / Keep error wording, but redact keys, accounts, paths, and conversation content."
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "脱敏截图与补充信息 / Redacted screenshots and additional details"
+      description: "可选；请勿上传原始配置、认证、会话日志、备份或恢复文件。 / Optional. Do not attach original configuration, authentication, session logs, backups, or recovery files."
+  - type: input
+    id: related
+    attributes:
+      label: "另一平台的原 Issue 链接 / Existing issue on the other platform"
+      description: "若已在 Gitee 报告同一问题，请提供链接，便于统一跟进。 / If you already reported this on Gitee, link it so discussion can stay together."

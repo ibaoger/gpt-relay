@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "使用说明与常见问题 / User guide and FAQ"
+    url: https://github.com/ibaoger/gpt-relay#readme
+    about: "查看安装、切换、恢复和兼容范围 / Read about installation, switching, recovery, and compatibility"
+  - name: "Gitee 问题列表 / Gitee issues"
+    url: https://gitee.com/ibaoger/gpt-relay/issues
+    about: "也可在 Gitee 提问；同一问题优先在一个平台跟进 / You may use Gitee; prefer one platform for each report"

@@ -1,0 +1,42 @@
+name: "功能建议 / Feature request"
+description: "提出使用需求或文档改进 / Suggest a feature or documentation improvement"
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索已有建议。公开仓库不提供源码，功能与文档改进请通过 Issue 讨论。
+        Search existing suggestions first. This public repository does not provide the source code; discuss feature and documentation improvements through Issues.
+
+        不要公开 API Key、令牌、auth.json、profiles.enc、switch.enc、完整会话或恢复文件。
+        Do not post API keys, tokens, auth.json, profiles.enc, switch.enc, complete conversations, or recovery files.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前检查 / Before submitting"
+      options:
+        - label: "我已搜索现有建议，内容不含凭据或个人会话。 / I searched existing suggestions, and this report contains no credentials or personal conversations."
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "使用场景与问题 / Use case and problem"
+      description: "说明要完成的任务及当前遇到的困难。 / Describe the task and what currently makes it difficult."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "建议的行为或文档改进 / Suggested behavior or documentation change"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "平台、版本与替代方法 / Platform, version, and alternatives"
+      description: "如有关，请填写软件、系统与客户端版本，以及当前的替代操作。 / If relevant, include app, OS, and client versions and your current workaround."
+  - type: input
+    id: related
+    attributes:
+      label: "另一平台的原 Issue 链接 / Existing issue on the other platform"
+      description: "若已在 Gitee 提交，请提供原链接。 / Link the original report if already submitted on Gitee."
