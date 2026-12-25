@@ -27,13 +27,15 @@
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `gptrelay-ubuntu-x64.zip` |
 | macOS Universal（状态见下文） | `GPT中转接力-macos-universal.dmg` | `gptrelay-macos-universal.dmg` |
 
+国内版发行文件和包内程序均保留中文名称。Windows、Ubuntu ZIP 只含正式程序，macOS ZIP 只含完整 `.app`。使用说明在仓库中维护；请同时保留发行版提供的 `LICENSE.txt` 和 `THIRD_PARTY_LICENSES.txt`。
+
 <!-- MACOS_STATUS_START -->
-macOS 公开安装包待维护者在 Mac 上完成资料替换、重新签名和打包后上传；当前发行附件仅提供 Windows、Ubuntu。macOS 截图供界面参考。
+macOS 国内版和海外版构建均已完成 Developer ID 签名和 Apple 公证。应用与 DMG 已附加公证票据，并通过 Gatekeeper 验证，ZIP 内含已附加票据的应用。可下载文件以各平台发行版的实际附件为准。
 <!-- MACOS_STATUS_END -->
 
-Windows 系统目标为 Windows 10 及以上 x64；Ubuntu 需要 GTK 3、libsecret-tools 和已解锁的系统密钥环。macOS 为 Intel 与 Apple Silicon 通用应用；构建目标分别为 macOS 10.12 和 11.0，最低版本仍待实机验证。当前 macOS 打包方案使用临时签名，尚未完成 Developer ID 签名和 Apple 公证。安装步骤和限制见[使用指南](docs/USER_GUIDE.zh-CN.md#下载安装)。
+Windows 系统目标为 Windows 10 及以上 x64。Ubuntu 需要 GTK 3、libsecret-tools 和已解锁的系统密钥环。macOS 为 Intel 与 Apple Silicon 通用应用，构建目标分别为 macOS 10.12 和 11.0，最低版本仍待对应系统实机验证。安装步骤和限制见[使用指南](docs/USER_GUIDE.zh-CN.md#下载安装)。
 
-发行版随附 `SHA256SUMS.txt` 时，可用它核对下载文件的完整性。
+发行版随附 `SHA256SUMS.txt`，按本地及 Gitee 的原文件名校验。GitHub 可能规范化中文下载文件名，附件标签会显示完整中文名称；从 GitHub 下载时使用 `SHA256SUMS-GITHUB.txt`，具体名称映射见发行说明。macOS 也提供同一基础名称的 `.zip` 格式；已公证应用内的资料保留构建时快照，最新说明与截图以本仓库为准。
 
 ## 快速开始
 

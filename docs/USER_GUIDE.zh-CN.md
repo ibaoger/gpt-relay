@@ -16,11 +16,15 @@
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `gptrelay-ubuntu-x64.zip` |
 | macOS Universal | `GPT中转接力-macos-universal.dmg` | `gptrelay-macos-universal.dmg` |
 
+国内版文件和程序保留中文名称。Windows、Ubuntu ZIP 只放正式运行程序；macOS ZIP 只放完整 `.app`。使用指南在本仓库中阅读，使用许可和第三方许可全文分别作为 `LICENSE.txt`、`THIRD_PARTY_LICENSES.txt` 发行附件提供，请一并保留。
+
+本地及 Gitee 原文件名使用 `SHA256SUMS.txt` 校验。GitHub 可能规范化中文下载名，其附件标签保留完整中文名称；从 GitHub 下载请使用 `SHA256SUMS-GITHUB.txt`，并核对发行说明中的名称映射。
+
 ### Windows
 
 系统目标为 Windows 10 及以上的 x64 桌面。最低系统版本及不同显示缩放场景尚未全部完成实机验证。
 
-解压后运行 `GPT中转接力.exe` 或 `GPTRelay.exe`。附带的 `GPT中转接力-演示版.exe`／`GPTRelay-demo.exe` 使用临时目录和虚构凭据，可用于查看操作流程。
+解压后运行 `GPT中转接力.exe` 或 `GPTRelay.exe`。需要演示时，对正式程序使用 `--demo` 参数；演示使用临时目录和虚构凭据，ZIP 不再附带单独演示程序。
 
 ### Ubuntu
 
@@ -32,13 +36,15 @@ chmod +x GPT中转接力
 ./GPT中转接力
 ```
 
-海外版将程序名换为 `GPTRelay`。如果密钥环不可用或尚未解锁，先处理系统密钥环，再启动软件。演示程序为 `GPT中转接力-演示版`／`GPTRelay-demo`，同样需要执行权限。
+海外版将程序名换为 `GPTRelay`。如果密钥环不可用或尚未解锁，先处理系统密钥环，再启动软件。需要演示时运行 `./GPT中转接力 --demo` 或 `./GPTRelay --demo`，无需单独演示程序。
 
 ### macOS
 
-打开 DMG，将 `GPT中转接力.app` 或 `GPTRelay.app` 拖入 Applications。两版均包含 Intel 与 Apple Silicon 原生架构。Intel 的构建目标为 macOS 10.12，Apple Silicon 为 macOS 11.0；这些最低版本仍待对应系统实机验证。
+打开 DMG，将 `GPT中转接力.app` 或 `GPTRelay.app` 拖入 Applications。两版均包含 Intel 与 Apple Silicon 原生架构。Intel 的构建目标为 macOS 10.12，Apple Silicon 为 macOS 11.0。这些最低版本仍待对应系统实机验证。
 
-当前安装包使用临时签名，尚未完成 Developer ID 签名和 Apple 公证。首次打开时，系统可能要求在“系统设置／系统偏好设置 → 隐私与安全性”中确认允许。先核对下载来源和发行版公布的 SHA-256 校验值；无需关闭系统整体安全保护。
+当前 macOS 构建已完成 Developer ID 签名和 Apple 公证，应用与 DMG 均已附加公证票据，并通过 Gatekeeper 验证。ZIP 内含已附加票据的应用，可解压后拖入 Applications。下载时以发行版实际附件为准，并核对来源和发行方提供的 SHA-256 校验值。
+
+ZIP 中的整个 `.app` 都是正式程序的一部分。请勿删除其内部资源、签名或票据文件。应用内的说明和截图保留该次公证构建时的快照；最新资料以本仓库为准。
 
 ## 第一次使用
 

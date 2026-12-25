@@ -16,11 +16,15 @@ Download the appropriate package from this repository's Releases page and fully 
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `gptrelay-ubuntu-x64.zip` |
 | macOS Universal | `GPT中转接力-macos-universal.dmg` | `gptrelay-macos-universal.dmg` |
 
+Domestic files and applications retain their Chinese names. Windows and Ubuntu ZIPs contain only the production executable. macOS ZIPs contain the complete `.app`. Read the user guide in this repository and retain the separate `LICENSE.txt` and `THIRD_PARTY_LICENSES.txt` release attachments.
+
+Use `SHA256SUMS.txt` for original local and Gitee filenames. GitHub may normalize Chinese download filenames while asset labels show the complete Chinese names. For GitHub downloads, use `SHA256SUMS-GITHUB.txt` and check the mapping in the release notes.
+
 ### Windows
 
 The target is Windows 10 or later on x64. The minimum OS version and all display scaling scenarios have not been verified on physical systems.
 
-Extract the archive and run `GPTRelay.exe` or `GPT中转接力.exe`. The included `GPTRelay-demo.exe` / `GPT中转接力-演示版.exe` uses a temporary directory and fictional credentials to demonstrate the workflow.
+Extract the archive and run `GPTRelay.exe` or `GPT中转接力.exe`. For a demonstration, run the production program with `--demo`; it uses a temporary directory and fictional credentials. ZIPs no longer include a separate demo executable.
 
 ### Ubuntu
 
@@ -32,13 +36,15 @@ chmod +x GPTRelay
 ./GPTRelay
 ```
 
-For the domestic edition, replace `GPTRelay` with `GPT中转接力`. If the keyring is unavailable or locked, resolve that system issue before launching the app. The demo executable is `GPTRelay-demo` / `GPT中转接力-演示版` and also needs execute permission.
+For the domestic edition, replace `GPTRelay` with `GPT中转接力`. If the keyring is unavailable or locked, resolve that system issue before launching the app. Run `./GPTRelay --demo` or `./GPT中转接力 --demo` for a demonstration; no separate demo executable is needed.
 
 ### macOS
 
-Open the DMG and drag `GPTRelay.app` or `GPT中转接力.app` into Applications. Both editions contain native Intel and Apple Silicon binaries. Build targets are macOS 10.12 for Intel and macOS 11.0 for Apple Silicon; those minimum versions still require testing on the corresponding systems.
+Open the DMG and drag `GPTRelay.app` or `GPT中转接力.app` into Applications. Both editions contain native Intel and Apple Silicon binaries. Build targets are macOS 10.12 for Intel and macOS 11.0 for Apple Silicon. Those minimum versions still require testing on the corresponding systems.
 
-The current packages are ad hoc signed and have not received Developer ID signing or Apple notarization. On first launch, macOS may require confirmation in System Settings / System Preferences → Privacy & Security. Verify the download source and the SHA-256 checksum published with the release first. You do not need to disable system-wide security protections.
+The current macOS builds are Developer ID signed and notarized by Apple. The apps and DMGs include stapled notarization tickets and have passed Gatekeeper checks. ZIP packages contain the apps with their tickets attached and can be extracted before moving the app into Applications. Check the actual release attachments for availability, then verify the download source and the SHA-256 checksum provided by the publisher.
+
+The entire `.app` in the ZIP is the production application. Do not remove its resources, signature, or ticket files. Embedded instructions and screenshots remain a snapshot from that notarized build; consult this repository for current materials.
 
 ## First use
 

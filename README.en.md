@@ -27,13 +27,15 @@ Download the appropriate release attachment and fully extract ZIP packages befor
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `gptrelay-ubuntu-x64.zip` |
 | macOS Universal, see status below | `GPT中转接力-macos-universal.dmg` | `gptrelay-macos-universal.dmg` |
 
+Domestic release files and applications retain their Chinese names. Windows and Ubuntu ZIPs contain only the production executable. macOS ZIPs contain the complete `.app`. User documentation is maintained in this repository. Keep the release's `LICENSE.txt` and `THIRD_PARTY_LICENSES.txt` alongside the software.
+
 <!-- MACOS_STATUS_START -->
-Public macOS packages await documentation replacement, re-signing, and packaging on a Mac. Current release assets cover Windows and Ubuntu. The macOS screenshot is a UI reference.
+Both macOS editions have completed Developer ID signing and Apple notarization. The apps and DMGs include stapled notarization tickets and have passed Gatekeeper checks. ZIP packages contain the apps with their tickets attached. Available downloads depend on the actual files attached to each platform's release.
 <!-- MACOS_STATUS_END -->
 
-Windows targets Windows 10 or later on x64. Ubuntu requires GTK 3, libsecret-tools, and an unlocked system keyring. macOS uses a Universal application for Intel and Apple Silicon, targeting macOS 10.12 and 11.0 respectively; the minimum versions still require testing on the corresponding systems. The current macOS packaging process uses ad hoc signing and has not completed Developer ID signing or Apple notarization. See the [installation guide](docs/USER_GUIDE.en.md#download-and-install) for steps and limitations.
+Windows targets Windows 10 or later on x64. Ubuntu requires GTK 3, libsecret-tools, and an unlocked system keyring. macOS uses a Universal application for Intel and Apple Silicon, targeting macOS 10.12 and 11.0 respectively. The minimum versions still require testing on the corresponding systems. See the [installation guide](docs/USER_GUIDE.en.md#download-and-install) for steps and limitations.
 
-When a release includes `SHA256SUMS.txt`, use it to check the integrity of downloaded files.
+`SHA256SUMS.txt` uses the original local and Gitee filenames. GitHub may normalize Chinese download filenames; asset labels display the complete Chinese names. Use `SHA256SUMS-GITHUB.txt` for GitHub downloads and consult the release notes for the filename mapping. The macOS packages are also available with the same basename and a `.zip` extension. Documentation embedded in notarized apps remains a build-time snapshot; this repository contains the current instructions and screenshots.
 
 ## Quick start
 
