@@ -15,6 +15,8 @@
 
 软件不附送账号、订阅或 API 额度。
 
+固定“欧迈平台”接口为 `https://api-cdn.omymodel.com/v1`。条目上的访问图标通过系统默认浏览器打开 [欧迈平台官网](https://api-cdn.omymodel.com)，不会切换接口。旧地址升级及凭据保留规则见[使用指南](docs/USER_GUIDE.zh-CN.md#第一次使用)。
+
 ## 下载 V1.1.4
 
 [GitHub 发行版](https://github.com/ibaoger/gpt-relay/releases/tag/v1.1.4) · [Gitee 发行版](https://gitee.com/ibaoger/gpt-relay/releases/tag/v1.1.4)

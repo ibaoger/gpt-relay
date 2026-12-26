@@ -49,13 +49,15 @@ The entire `.app` in the ZIP is the production application. Do not remove its re
 ## First use
 
 1. Open GPTRelay and review the detected configuration. If the ChatGPT desktop app is already signed in with a subscription account, you do not need to install Codex CLI or manually fill in missing configuration settings.
-2. Enter an endpoint key or add your own endpoint. The built-in “欧迈平台” endpoint uses `https://api.omymodel.net/v1`. Its name, address, and position are fixed, and it cannot be deleted; you can enter or replace your own key. Other endpoints can be added, edited, and deleted, except that the active endpoint cannot be deleted.
+2. Enter an endpoint key or add your own endpoint. The built-in “欧迈平台” endpoint uses `https://api-cdn.omymodel.com/v1`. Its name, address, and position are fixed, and it cannot be deleted; you can enter or replace your own key. Its visit icon opens `https://api-cdn.omymodel.com` in your system default browser without selecting or switching endpoints. Other endpoints can be added, edited, and deleted, except that the active endpoint cannot be deleted.
 3. Select a subscription account or endpoint. Saving an endpoint only saves its details; it does not apply a switch.
 4. Wait for relevant tasks to finish and exit every ChatGPT desktop app, Codex CLI instance, and running task that shares the configuration directory. Click “应用切换” (Apply switch).
 5. Review the session scope and preview below, then confirm.
 6. Reopen your client and continue the original session. When no subscription credentials have been saved, sign in through the client after switching back. Saved tokens can also expire.
 
 Configurations that explicitly select another provider or credential store may be rejected. Keep the message and review the configuration and supported scope. Switching changes the login method, provider, and endpoint address while preserving unrelated model, plugin, and MCP settings.
+
+Old stores containing the built-in provider remain readable, with saved keys and subscription credentials preserved. If the client still uses `https://api.omymodel.net/v1`, inspection and preview do not rewrite its configuration. Select the built-in provider and confirm “应用切换” (Apply switch) to update the active address. User-added endpoints using the old domain are not replaced automatically.
 
 ## Choose the session scope
 

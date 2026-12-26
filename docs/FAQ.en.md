@@ -12,7 +12,9 @@ It is a local configuration and session continuation tool. It does not call mode
 
 ## Do I have to use the built-in provider?
 
-You can add and use other compatible endpoints. The built-in “欧迈平台” endpoint is `https://api.omymodel.net/v1`. Its name, address, and position are fixed, and it cannot be deleted; you can enter or replace your own key. Its presence does not include service credits. After saving an endpoint, select it and apply the switch.
+You can add and use other compatible endpoints. The built-in “欧迈平台” endpoint is `https://api-cdn.omymodel.com/v1`. Its name, address, and position are fixed, and it cannot be deleted; you can enter or replace your own key. Its visit icon opens `https://api-cdn.omymodel.com` in your default browser without switching endpoints. Its presence does not include service credits. After saving an endpoint, select it and apply the switch.
+
+Upgrading preserves the old fixed entry's saved key and subscription credentials. If the client still uses the old address, select the built-in provider and confirm the switch; opening GPTRelay alone does not replace the active configuration. User-added endpoints using the old domain remain unchanged.
 
 ## Do I need Codex CLI if I only use the ChatGPT desktop app?
 

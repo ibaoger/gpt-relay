@@ -2,6 +2,10 @@
 
 ## v1.1.4
 
+Windows／Ubuntu 本地修订包：将固定欧迈接口更新为 `https://api-cdn.omymodel.com/v1`，并在条目上加入通过系统默认浏览器访问 `https://api-cdn.omymodel.com` 的图标。点击访问不会切换接口。兼容读取旧固定接口库，保留密钥和订阅资料；已启用旧地址须确认切换后更新，自定义旧域名接口保持原样。macOS 原有签名、公证安装包保持不变。线上可下载文件以发行版实际附件为准。
+
+Windows/Ubuntu local revision: update the fixed provider endpoint to `https://api-cdn.omymodel.com/v1` and add a visit icon that opens `https://api-cdn.omymodel.com` in the system default browser without switching endpoints. Old fixed-entry stores retain their saved keys and subscription credentials. Updating an active old address requires a confirmed switch; user-added old-domain endpoints remain unchanged. Existing signed and notarized macOS packages are unchanged. Available online downloads depend on the actual release attachments.
+
 分发资料调整：运行截图改为透明圆角；国内版保留中文文件名，GitHub 通过完整中文附件标签和独立校验清单对应其规范化下载名；Windows、Ubuntu ZIP 仅包含正式程序，许可文本改为独立发行附件。macOS 安装包内容保持已公证版本，完整应用及签名票据不变。
 
 Distribution updates: screenshots use transparent rounded corners; domestic files retain Chinese names, with full Chinese GitHub asset labels and a separate checksum list for normalized download names. Windows and Ubuntu ZIPs contain only the production executable, with license texts supplied as separate release attachments. macOS package content remains the notarized version, including the complete application and signature tickets.

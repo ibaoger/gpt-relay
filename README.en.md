@@ -15,6 +15,8 @@ Switch the local Codex configuration used by the ChatGPT desktop app and Codex C
 
 No account, subscription, or API credits are included.
 
+The built-in “欧迈平台” endpoint is `https://api-cdn.omymodel.com/v1`. Its visit icon opens the [provider website](https://api-cdn.omymodel.com) in your default browser without switching endpoints. See the [user guide](docs/USER_GUIDE.en.md#first-use) for old-address upgrades and credential preservation.
+
 ## Download V1.1.4
 
 [GitHub release](https://github.com/ibaoger/gpt-relay/releases/tag/v1.1.4) · [Gitee release](https://gitee.com/ibaoger/gpt-relay/releases/tag/v1.1.4)
