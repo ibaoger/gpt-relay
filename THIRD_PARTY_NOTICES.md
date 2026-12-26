@@ -13,9 +13,9 @@ GPTRelay distribution files use the components below. Their respective owners re
 | MinGW-w64 runtime | Windows 运行库 / Windows runtime support | [Full runtime notices](licenses/MinGW-w64-runtime-NOTICES.txt); referenced [LGPL 2.1](licenses/LGPL-2.1.txt) |
 | winpthreads | Windows 工具链运行库告知 / Windows toolchain runtime notices | [MIT/BSD-style notices](licenses/winpthreads-NOTICES.txt) |
 
-Windows 的 GCC 运行库使用随工具链提供的运行库例外；GPTRelay 本身的使用条件见仓库中的使用许可。仓库 `licenses/` 保留许可证全文和原始版权声明。精简安装 ZIP 之外，发行版另附 `THIRD_PARTY_LICENSES.txt`，包含本声明和全部第三方许可全文；请随软件一并保留。已公证 macOS 应用内的既有许可保持原样。
+Windows 的 GCC 运行库使用随工具链提供的运行库例外；GPTRelay 本身的使用条件见仓库中的使用许可。仓库 `licenses/` 保留许可证全文和原始版权声明。Windows、Ubuntu 每个安装 ZIP 的 `GPTRelay/` 目录下均包含运行程序和 `LICENSE` 两个文件；包内 `LICENSE` 汇总软件使用授权、本声明和全部第三方许可全文，请随程序一并保留，无需另行下载授权文件。macOS 安装包待在 Mac 上重新构建、签名和公证，本轮不提供。
 
-The Windows GCC runtime libraries are accompanied by the toolchain's Runtime Library Exception. GPTRelay's own terms are stated separately in this repository. The repository's `licenses/` directory retains the complete license texts and original copyright notices. Releases provide `THIRD_PARTY_LICENSES.txt` separately from the minimal installer ZIPs; it contains this notice and all third-party license texts. Keep it with the software. Existing licenses inside notarized macOS apps remain unchanged.
+The Windows GCC runtime libraries are accompanied by the toolchain's Runtime Library Exception. GPTRelay's own terms are stated separately in this repository. The repository's `licenses/` directory retains the complete license texts and original copyright notices. Each Windows and Ubuntu installer ZIP has a `GPTRelay/` directory containing exactly two files: the executable and `LICENSE`. The package's `LICENSE` combines the software's usage terms, this notice and all third-party license texts. Keep it with the executable; no separate license download is needed. macOS installers are not included in this revision and require a new Mac build, signing and notarization.
 
 GTK、Secret Service / 系统密钥环、Windows 系统库及 macOS 系统框架由操作系统提供或由用户另行安装，不包含在此软件的发行包中；这些组件按各自的条款提供。此软件与 OpenAI、GitHub、Gitee 或上述第三方项目没有由本声明产生的隶属或背书关系。
 

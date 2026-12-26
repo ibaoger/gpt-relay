@@ -26,7 +26,7 @@ Wait for tasks to finish and close every client sharing the configuration direct
 
 ## Can I switch the endpoint without processing sessions?
 
-Yes. Clear “批量接力全部可用会话” (Continue all eligible sessions) and leave the session unselected. You can also select one session from the dropdown and preview it before continuation.
+Yes. The latest Windows/Ubuntu revision defaults to configuration only: leave “批量接力全部可用会话” (Continue all eligible sessions) unchecked and do not select a session. Select batch continuation or one session explicitly when needed, then review before confirming.
 
 ## Why are some sessions skipped?
 
@@ -46,15 +46,23 @@ You need to sign in through the client if no usable subscription credentials wer
 
 ## Can I delete the recovery file and retry after a failed switch?
 
-Do not delete `switch.enc` directly. Keep clients closed and reopen the same or a compatible newer version to let recovery run. If external changes or recovery failures are reported, preserve the state before reporting the redacted error. Restoring a log backup removes records created after that backup and does not undo working-file changes. See [the recovery instructions](USER_GUIDE.en.md#interrupted-switching-and-recovery).
+Do not delete `switch.enc`, `restore.enc`, or `recovery/` directly. Keep clients closed and use the recovery interface to repair unfinished operations. If external changes or recovery failures are reported, preserve the state before reporting the redacted error. Configuration recovery does not roll back sessions. Manually restoring a log backup removes records created after it without undoing working-file changes. See [the recovery instructions](USER_GUIDE.en.md#interrupted-switching-and-recovery).
+
+## What do “Awaiting validation” and “Restore last usable” mean?
+
+The latest Windows/Ubuntu revision checks local files without requesting a model. A switch initially shows “待验证” (Awaiting validation). After receiving a full reply in the actual client, explicitly confirm that client in “恢复 / 确认可用…”. “Restore last usable” can then use a confirmed destination; pre-change backups and the original state are not automatically considered usable. Recovery mainly restores login settings, provider, address and paired authentication, preserves the current model and unrelated settings by default, and does not scan or roll back sessions. Network, credit and account issues still require the respective service.
+
+## How can I recover if the main app will not open?
+
+For Windows and Ubuntu, run the same production executable with `--recovery`, such as `.\GPTRelay.exe --recovery` or `./GPTRelay --recovery`. No extra tool is needed. Add `--status` to query; restore actions preview by default and write only with `--yes`. The original user, data directory and system encryption key are still required. See [arguments and examples](USER_GUIDE.en.md#when-the-main-application-cannot-start). No macOS installer is included in this revision; source changes alone do not establish runtime compatibility.
 
 ## Are local data and keys uploaded?
 
 GPTRelay has no telemetry, connectivity checks, or automatic updates, and does not make model requests. Keys and recent subscription credentials are protected using local credential mechanisms. The active `auth.json` and session backups are still plaintext files restricted by local user permissions. When you resume a conversation, the client may send retained history, tool results, and images to the selected service. See [Privacy and local data](PRIVACY.md).
 
-## Does the “zero risk” wording in the window guarantee no risk?
+## Does local recovery guarantee that an account or endpoint works?
 
-No. That display wording does not guarantee account safety, service availability, compatibility, or risk-free data handling. Choose an endpoint you trust, review the session scope you will continue, and follow the relevant service rules.
+No. Local recovery checks files and authentication state, not account validity, credits, network connectivity or service behavior. Choose an endpoint you trust, review the session scope you will continue, and follow the relevant service rules.
 
 ## Where should I report a problem?
 

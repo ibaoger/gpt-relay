@@ -6,17 +6,19 @@ For V1.1.4. GPTRelay switches the local Codex configuration used by the ChatGPT 
 
 GPTRelay is closed source and free to use. ChatGPT subscriptions, API requests, and third-party services may have their own charges.
 
+The recovery interface and configuration-only default below apply to this Windows/Ubuntu revision. This revision contains no macOS installer; a new Mac build, signing, notarization and runtime verification remain pending.
+
 ## Download and install
 
 Download the appropriate package from this repository's Releases page and fully extract ZIP files before running the application. The domestic and international editions have different filenames and the same functionality.
 
 | Platform | Domestic edition | International edition |
 | --- | --- | --- |
-| Windows x64 | `GPT中转接力-Windows-x64.zip` | `gptrelay-windows-x64.zip` |
-| Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `gptrelay-ubuntu-x64.zip` |
-| macOS Universal | `GPT中转接力-macos-universal.dmg` | `gptrelay-macos-universal.dmg` |
+| Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
+| Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
+| macOS Universal | New build, signing and notarization pending | Not included |
 
-Domestic files and applications retain their Chinese names. Windows and Ubuntu ZIPs contain only the production executable. macOS ZIPs contain the complete `.app`. Read the user guide in this repository and retain the separate `LICENSE.txt` and `THIRD_PARTY_LICENSES.txt` release attachments.
+Domestic files and applications retain their Chinese names. The English name is `GPTRelay`. Each Windows and Ubuntu ZIP contains a `GPTRelay/` directory with exactly two files: the executable and `LICENSE`. The license combines the software terms, third-party notices and complete license texts. Keep the directory and both files together; no separate license download is needed.
 
 Use `SHA256SUMS.txt` for original local and Gitee filenames. GitHub may normalize Chinese download filenames while asset labels show the complete Chinese names. For GitHub downloads, use `SHA256SUMS-GITHUB.txt` and check the mapping in the release notes.
 
@@ -24,7 +26,7 @@ Use `SHA256SUMS.txt` for original local and Gitee filenames. GitHub may normaliz
 
 The target is Windows 10 or later on x64. The minimum OS version and all display scaling scenarios have not been verified on physical systems.
 
-Extract the archive and run `GPTRelay.exe` or `GPT中转接力.exe`. For a demonstration, run the production program with `--demo`; it uses a temporary directory and fictional credentials. ZIPs no longer include a separate demo executable.
+Fully extract the archive, enter `GPTRelay/`, and run `GPTRelay.exe` or `GPT中转接力.exe`. The directory can be placed at an English installation path such as `%LOCALAPPDATA%/Programs/GPTRelay`. For a demonstration, run the production program with `--demo`; it uses a temporary directory and fictional credentials. ZIPs no longer include a separate demo executable.
 
 ### Ubuntu
 
@@ -32,19 +34,16 @@ An x64 graphical desktop, GTK 3, libsecret-tools, an unlocked Secret Service key
 
 ```sh
 sudo apt-get install libgtk-3-0 libsecret-tools gnome-keyring fonts-noto-cjk
+cd GPTRelay
 chmod +x GPTRelay
 ./GPTRelay
 ```
 
-For the domestic edition, replace `GPTRelay` with `GPT中转接力`. If the keyring is unavailable or locked, resolve that system issue before launching the app. Run `./GPTRelay --demo` or `./GPT中转接力 --demo` for a demonstration; no separate demo executable is needed.
+For the domestic edition, replace only the executable name `GPTRelay` with `GPT中转接力`; keep the installation directory named `GPTRelay`. If the keyring is unavailable or locked, resolve that system issue before launching the app. Run `./GPTRelay --demo` or `./GPT中转接力 --demo` for a demonstration; no separate demo executable is needed.
 
 ### macOS
 
-Open the DMG and drag `GPTRelay.app` or `GPT中转接力.app` into Applications. Both editions contain native Intel and Apple Silicon binaries. Build targets are macOS 10.12 for Intel and macOS 11.0 for Apple Silicon. Those minimum versions still require testing on the corresponding systems.
-
-The current macOS builds are Developer ID signed and notarized by Apple. The apps and DMGs include stapled notarization tickets and have passed Gatekeeper checks. ZIP packages contain the apps with their tickets attached and can be extracted before moving the app into Applications. Check the actual release attachments for availability, then verify the download source and the SHA-256 checksum provided by the publisher.
-
-The entire `.app` in the ZIP is the production application. Do not remove its resources, signature, or ticket files. Embedded instructions and screenshots remain a snapshot from that notarized build; consult this repository for current materials.
+This revision does not include a macOS installer. Both future editions use the English physical application directory `GPTRelay.app`; drag that app into Applications when installing. Menus and the interface display “GPT中转接力” or “GPTRelay” according to the edition. The source uses unified product names and English installation/data directories, but a new Mac build, signing, notarization and runtime verification are required before publication. Historical packages do not establish the behavior of this revision.
 
 ## First use
 
@@ -63,9 +62,9 @@ Old stores containing the built-in provider remain readable, with saved keys and
 
 | Mode | Action and result |
 | --- | --- |
-| Batch continuation | “批量接力全部可用会话” (Continue all eligible sessions) is selected by default. Review the list of local sessions across projects in the selected Codex directory, then click “切换并批量接力” (Switch and continue in batch) |
-| Configuration only | Clear the batch checkbox and leave the session unselected. This is the default when no local sessions exist |
-| One session | Clear the batch checkbox, select a session from the dropdown, and review its text preview before confirming |
+| Batch continuation | Explicitly select “批量接力全部可用会话” (Continue all eligible sessions). Review local sessions across projects, then click “切换并批量接力” (Switch and continue in batch) |
+| Configuration only | The latest Windows/Ubuntu default: leave batch unchecked and do not select a session |
+| One session | Leave batch unchecked, select a session from the dropdown, and review its text preview before confirming |
 
 “接力” means a backup and local context update are planned. “已就绪” means no new records have appeared since the previous continuation. “跳过” means the file remains unchanged, with the first failing check shown. The batch list does not display every message; select a single session when you need to review its text.
 
@@ -81,10 +80,33 @@ Different providers, unfinished tasks, incomplete records, unmatched tool result
 
 ## Interrupted switching and recovery
 
-Before changing a log, GPTRelay creates an adjacent `.jsonl.omy.bak` backup. There is one backup per log, replaced on a later change. Logs marked ready do not receive a new backup.
+The latest Windows/Ubuntu revision marks a locally completed switch “待验证” (Awaiting validation). After receiving a full reply in the ChatGPT desktop app or Codex CLI, open “恢复 / 确认可用…” (Recovery / Confirm usable), review the destination, and confirm the client you tested. Confirmations are recorded separately for each client. A successful file switch, original state, or pre-change backup is not automatically a confirmed usable point.
+
+“恢复上次可用 · 目标” (Restore last usable · destination) points to the latest confirmed destination. Normal file-authentication states can be restored directly. Use the detailed recovery interface when there is no confirmed point, login is required, the destination changed, or the entire TOML file would be replaced. Restoration preserves the current model, MCP, plugins, projects, approval and sandbox settings by default. A different confirmed model can be explicitly included in the detailed preview; replacing damaged TOML in full requires additional confirmation.
+
+Recovery handles configuration and authentication. It does not scan or restore sessions, SQLite, project files, or session backups. Session continuation is a separate choice during a normal switch. An explicit profile, custom provider, conflicting credential settings, or unrecognized external changes may block recovery; follow the reported reason.
+
+### When the main application cannot start
+
+Windows/Ubuntu recovery is built into the same production executable. Use the startup error page to open recovery, or launch it from a terminal. For the international Windows edition:
+
+```powershell
+.\GPTRelay.exe --recovery
+.\GPTRelay.exe --recovery --status
+.\GPTRelay.exe --recovery --restore-last-good
+.\GPTRelay.exe --recovery --restore-last-good --yes
+```
+
+For the domestic edition, use `GPT中转接力.exe`. On Ubuntu, use `./GPTRelay --recovery` or `./GPT中转接力 --recovery` with the same query or restore arguments; run `chmod +x` on that main executable if permissions are missing. No separate recovery package or companion executable is needed.
+
+Opening the recovery interface only displays the target and impact. CLI restore commands preview by default and write only with explicit `--yes`. Recovery needs the original system user, application data directory, and system encryption key. Unlock the keyring when required, and do not apply another computer's recovery records. For non-default directories, supply the same `--codex-home` and `--data-dir` as normal mode. Exit clients sharing the configuration before any write. Local restoration cannot resolve network failures, depleted credits, invalid accounts, or a lost system encryption key. This revision contains no macOS installer; the source entry point still requires Mac runtime verification.
+
+### Interrupted operations and session backups
+
+Before changing a log, GPTRelay creates an adjacent `.jsonl.GPTRelay.bak` backup. There is one backup per log, replaced on a later change. Logs marked ready do not receive a new backup.
 
 1. After an interruption, keep clients closed and reopen the same GPTRelay version or a compatible newer version so it can inspect the unfinished transaction first.
-2. If an external modification or recovery failure is reported, preserve the configuration, authentication, endpoint store, `switch.enc`, affected logs, and backups with their directory relationships intact. Do not delete `switch.enc` or overwrite logs directly.
+2. Use “修复未完成操作” (Repair unfinished operation) first. If an external modification or recovery failure is reported, preserve configuration, authentication, the endpoint store, `switch.enc`, `restore.enc`, `recovery/`, affected logs and backups with their directory relationships intact. Do not delete recovery files or overwrite logs directly.
 3. Report the redacted error and reproduction steps through this repository's Issues. Do not publicly upload those original files: they may contain keys, tokens, and complete conversations.
 
 If manual restoration is necessary, first resolve the unfinished transaction, close clients, and save separate copies of the current log and backup before using a copy of the backup. Restoration removes session records added after that backup; it does not undo changes to files in the working directory. Moving protected recovery material to another computer does not make it recoverable there.
@@ -95,6 +117,7 @@ If manual restoration is necessary, first resolve the unfinished transaction, cl
 | --- | --- |
 | `--demo` | Demonstrate using a temporary directory and fictional credentials |
 | `--status` | Print redacted configuration status; inspect it yourself before sharing |
+| `--recovery` | Windows/Ubuntu: open built-in recovery; add `--status` to query, or a restore action to preview |
 | `--version` | Display the version |
 | `--codex-home` | Explicitly select the Codex configuration directory |
 | `--data-dir` | Explicitly select GPTRelay's private data directory |
