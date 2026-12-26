@@ -32,10 +32,10 @@ Download the appropriate release attachment and fully extract each ZIP and open 
 
 Domestic release files and applications retain their Chinese names. The English product name is `GPTRelay`. Each Windows and Ubuntu ZIP uses a `GPTRelay/` top-level directory containing exactly two files: the executable and `LICENSE`. The license combines the software terms, third-party notices and complete license texts. Keep both files together. User documentation is maintained in this repository.
 
-Each Windows/Ubuntu package contains one production executable with switching, recovery and demonstration built in. If the main interface cannot open, run the same executable with `--recovery`; no extra tool is required. See [recovery instructions](docs/USER_GUIDE.en.md#interrupted-switching-and-recovery). International executables are `GPTRelay.exe` and `GPTRelay`; domestic executables are `GPT中转接力.exe` and `GPT中转接力`. The macOS source uses the same names, but this revision includes no macOS installer. A new Mac build, signing and notarization are required before publication.
+Each Windows/Ubuntu package contains one production executable with switching, recovery and demonstration built in. If the main interface cannot open, run the same executable with `--recovery`; no extra tool is required. See [recovery instructions](docs/USER_GUIDE.en.md#interrupted-switching-and-recovery). International executables are `GPTRelay.exe` and `GPTRelay`; domestic executables are `GPT中转接力.exe` and `GPT中转接力`. The macOS source and universal installers use the app names for their respective regions.
 
 <!-- MACOS_STATUS_START -->
-This revision provides no macOS installer. The renamed macOS version must be rebuilt, signed and notarized on a Mac before distribution.
+Both macOS editions have completed Developer ID signing and Apple notarization. The apps and DMGs include stapled notarization tickets and have passed Gatekeeper checks. ZIP packages contain the apps with their tickets attached. Available downloads depend on the actual files attached to each platform's release.
 <!-- MACOS_STATUS_END -->
 
 Windows targets Windows 10 or later on x64. Ubuntu requires GTK 3, libsecret-tools, and an unlocked system keyring. macOS uses a Universal application for Intel and Apple Silicon, targeting macOS 10.12 and 11.0 respectively. The minimum versions still require testing on the corresponding systems. See the [installation guide](docs/USER_GUIDE.en.md#download-and-install) for steps and limitations.

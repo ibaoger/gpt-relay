@@ -6,7 +6,7 @@ For V1.1.4. GPTRelay switches the local Codex configuration used by the ChatGPT 
 
 GPTRelay is closed source and free to use. ChatGPT subscriptions, API requests, and third-party services may have their own charges.
 
-The recovery interface and configuration-only default below apply to this Windows/Ubuntu revision. This revision contains no macOS installer; a new Mac build, signing, notarization and runtime verification remain pending.
+The recovery interface and configuration-only default below apply to this Windows/Ubuntu revision. This release also includes signed and notarized macOS Universal DMG/ZIP packages; minimum OS support and runtime compatibility still need testing on the corresponding Macs.
 
 ## Download and install
 
@@ -99,7 +99,7 @@ Windows/Ubuntu recovery is built into the same production executable. Use the st
 
 For the domestic edition, use `GPT中转接力.exe`. On Ubuntu, use `./GPTRelay --recovery` or `./GPT中转接力 --recovery` with the same query or restore arguments; run `chmod +x` on that main executable if permissions are missing. No separate recovery package or companion executable is needed.
 
-Opening the recovery interface only displays the target and impact. CLI restore commands preview by default and write only with explicit `--yes`. Recovery needs the original system user, application data directory, and system encryption key. Unlock the keyring when required, and do not apply another computer's recovery records. For non-default directories, supply the same `--codex-home` and `--data-dir` as normal mode. Exit clients sharing the configuration before any write. Local restoration cannot resolve network failures, depleted credits, invalid accounts, or a lost system encryption key. This revision contains no macOS installer; the source entry point still requires Mac runtime verification.
+Opening the recovery interface only displays the target and impact. CLI restore commands preview by default and write only with explicit `--yes`. Recovery needs the original system user, application data directory, and system encryption key. Unlock the keyring when required, and do not apply another computer's recovery records. For non-default directories, supply the same `--codex-home` and `--data-dir` as normal mode. Exit clients sharing the configuration before any write. Local restoration cannot resolve network failures, depleted credits, invalid accounts, or a lost system encryption key. The recovery commands here apply to Windows/Ubuntu; macOS runtime behavior still needs verification on target systems.
 
 ### Interrupted operations and session backups
 

@@ -6,7 +6,7 @@
 
 软件闭源并免费提供使用；ChatGPT 订阅、API 调用和第三方服务的费用由相应服务另行收取。
 
-下文恢复入口及“默认只切配置”适用于本轮 Windows／Ubuntu 修订。本轮不提供 macOS 安装包，须在 Mac 上重新构建、签名、公证和实机验证。
+下文恢复入口及“默认只切配置”适用于本轮 Windows／Ubuntu 修订。本发行版另提供已签名、公证的 macOS Universal DMG／ZIP；最低系统版本和对应 macOS 实机兼容性仍待验证。
 
 ## 下载安装
 
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
-| macOS Universal | 待重新构建、签名和公证 | 本轮不提供 |
+| macOS Universal | `GPT中转接力-macos-universal.dmg`／`.zip` | `GPTRelay-macos-universal.dmg`／`.zip` |
 
 国内版文件和程序保留中文名称，英文名称为 `GPTRelay`。Windows、Ubuntu 每个 ZIP 的 `GPTRelay/` 目录下恰好有运行程序和 `LICENSE` 两个文件；授权文件汇总软件授权、第三方声明和完整第三方许可。完整解压并保留该英文目录及两个文件，无需另下授权附件。使用指南在本仓库中阅读。
 
@@ -43,7 +43,7 @@ chmod +x GPT中转接力
 
 ### macOS
 
-本轮不提供 macOS 安装包。未来国内版与海外版包内的物理应用都使用英文目录 `GPTRelay.app`，安装时将其拖入 Applications；菜单和界面分别显示“GPT中转接力”或“GPTRelay”。源码已统一产品名称、英文安装目录和数据目录，仍须在 Mac 上重新构建、签名、公证并验证后发布。已有历史包不代表具备本轮功能或目录行为。
+国内 DMG／ZIP 内含 `GPT中转接力.app`，海外版内含 `GPTRelay.app`。将对应应用拖入 Applications；菜单和界面分别显示“GPT中转接力”或“GPTRelay”。两版 Universal 应用均已完成 Developer ID 签名和 Apple 公证；最低系统版本及所有运行行为仍须在对应 Mac 实机验证。
 
 ## 第一次使用
 
@@ -99,7 +99,7 @@ Windows／Ubuntu 的恢复功能就在同一个正式程序内。启动错误页
 
 海外版将程序名换为 `GPTRelay.exe`。Ubuntu 使用 `./GPT中转接力 --recovery` 或 `./GPTRelay --recovery`，同样支持上述查询和还原参数；缺少执行权限时先对该主程序执行 `chmod +x`。无需下载其他救援包，也无需在主程序旁放置配套工具。
 
-打开恢复界面只展示目标与影响；CLI 的还原命令默认预览，显式 `--yes` 才写入。原用户、原应用数据目录及原系统加密密钥必须可用；密钥环锁定时先解锁。不要将其他电脑的恢复记录直接套用。使用非默认目录时，传入与正常模式相同的 `--codex-home` 和 `--data-dir`。所有写入前均需正常退出共用配置的客户端。网络、额度、账号失效或系统密钥丢失无法通过本地还原解决。macOS 本轮不提供安装包，源码中的入口仍待 Mac 实机验证。
+打开恢复界面只展示目标与影响；CLI 的还原命令默认预览，显式 `--yes` 才写入。原用户、原应用数据目录及原系统加密密钥必须可用；密钥环锁定时先解锁。不要将其他电脑的恢复记录直接套用。使用非默认目录时，传入与正常模式相同的 `--codex-home` 和 `--data-dir`。所有写入前均需正常退出共用配置的客户端。网络、额度、账号失效或系统密钥丢失无法通过本地还原解决。本指南中的恢复命令步骤适用于 Windows／Ubuntu；macOS 运行行为仍需对应系统实机验证。
 
 ### 中断与会话备份
 

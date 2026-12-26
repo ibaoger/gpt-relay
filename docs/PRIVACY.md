@@ -4,7 +4,7 @@
 
 适用于 V1.1.4。以下说明描述软件当前的数据处理行为。
 
-新增的恢复点与主程序内置 `--recovery` 说明适用于本轮 Windows／Ubuntu 修订；切换与恢复使用同一个程序，不另行分发救援工具。本轮不提供 macOS 安装包，须在 Mac 上完成新的构建、签名、公证和实机验证。
+新增的恢复点与主程序内置 `--recovery` 说明适用于本轮 Windows／Ubuntu 修订；切换与恢复使用同一个程序，不另行分发救援工具。本发行版也提供已签名、公证的 macOS Universal 安装包；最低系统版本和实机兼容性仍待验证。
 
 ## 软件自身的网络行为
 
@@ -25,7 +25,7 @@ GPT中转接力不调用模型、不代理请求、不监听端口，没有统�
 
 其他 `CODEX_HOME` 需要通过 `--codex-home` 显式指定。软件不下载云附件，也不复制会话工作目录。
 
-软件私有数据默认位于以下英文目录；不会自动读取或迁移旧名称目录。macOS 行为仅描述源码默认值，本轮尚无 macOS 安装包：
+软件私有数据默认位于以下英文目录；不会自动读取或迁移旧名称目录。macOS 安装包使用下表所示的数据目录；目标系统版本仍须实机验证：
 
 | 系统 | 路径 |
 | --- | --- |
@@ -60,7 +60,7 @@ GitHub 和 Gitee 的公开 Issues、附件及截图会被其他人查看。请�
 
 For V1.1.4. This document describes the application's current data handling.
 
-The new recovery-point and built-in `--recovery` descriptions apply to this Windows/Ubuntu revision. Switching and recovery use the same executable, without a separate rescue tool. This revision includes no macOS installer; a new Mac build, signing, notarization and runtime verification remain pending.
+The new recovery-point and built-in `--recovery` descriptions apply to this Windows/Ubuntu revision. Switching and recovery use the same executable, without a separate rescue tool. This release also includes signed and notarized macOS Universal installers; minimum target OS support and runtime compatibility still need testing.
 
 ### Network behavior
 
@@ -81,7 +81,7 @@ The default Codex directory is `~/.codex`:
 
 Use `--codex-home` explicitly for another `CODEX_HOME`. GPTRelay does not download cloud attachments or copy a session's working directory.
 
-Default private application data locations use the English name below. Old-name directories are not automatically read or migrated. The macOS row describes the source default; no macOS installer is included in this revision:
+Default private application data locations use the English name below. Old-name directories are not automatically read or migrated. macOS packages use the data directory shown below; target OS support still needs runtime verification:
 
 | System | Path |
 | --- | --- |

@@ -2,29 +2,29 @@
 
 ## v1.1.4
 
-名称与目录统一：中文“GPT中转接力”、英文“GPTRelay”；安装目录和默认私有数据目录均使用 `GPTRelay`。不读取或迁移旧名称目录。最新发布集仅包含四份 Windows／Ubuntu ZIP 和两份校验清单。
+名称与目录统一：中文“GPT中转接力”、英文“GPTRelay”；安装目录和默认私有数据目录均使用 `GPTRelay`。不读取或迁移旧名称目录。最新发布集包含四份 Windows／Ubuntu ZIP、四份 macOS Universal DMG／ZIP 和两份校验清单。
 
-Unified names and directories: Chinese “GPT中转接力”, English “GPTRelay”; the installation directory and default private data directory both use `GPTRelay`. Old-name directories are not read or migrated. The latest release set contains four Windows/Ubuntu ZIPs and two checksum lists.
+Unified names and directories: Chinese “GPT中转接力”, English “GPTRelay”; the installation directory and default private data directory both use `GPTRelay`. Old-name directories are not read or migrated. The latest release set contains four Windows/Ubuntu ZIPs, four macOS Universal DMG/ZIP files and two checksum lists.
 
-Windows／Ubuntu 最新恢复修订：新增“恢复 / 确认可用…”及最近已确认目标的恢复入口。切换先显示“待验证”，用户在实际客户端收到完整回复后按客户端确认；恢复配置和配对认证，默认保留当前模型及 MCP 等无关设置，不回退会话。普通切换默认只切配置，会话接力需主动选择。修复文件占用时的认证回滚、损坏接口库下的确认点读取、GTK 主窗口和密钥环兼容。切换、恢复和演示全部集成在一个正式程序内，恢复界面及命令行使用 `--recovery`，不另发救援 ZIP。中文产品名为“GPT中转接力”，英文为“GPTRelay”；Windows／Ubuntu 程序名同步统一。macOS 本轮不分发安装包，须在 Mac 上重新构建、签名和公证。在线附件以发行版实际文件为准。
+Windows／Ubuntu 最新恢复修订：新增“恢复 / 确认可用…”及最近已确认目标的恢复入口。切换先显示“待验证”，用户在实际客户端收到完整回复后按客户端确认；恢复配置和配对认证，默认保留当前模型及 MCP 等无关设置，不回退会话。普通切换默认只切配置，会话接力需主动选择。修复文件占用时的认证回滚、损坏接口库下的确认点读取、GTK 主窗口和密钥环兼容。切换、恢复和演示全部集成在一个正式程序内，恢复界面及命令行使用 `--recovery`，不另发救援 ZIP。中文产品名为“GPT中转接力”，英文为“GPTRelay”；Windows／Ubuntu 程序名同步统一。本发行版另包含四份已签名、公证的 macOS Universal 安装文件；最低系统版本仍待对应系统实机验证。在线附件以发行版实际文件为准。
 
-Latest Windows/Ubuntu recovery revision: adds “恢复 / 确认可用…” and restoration to the latest explicitly confirmed destination. Switches are initially awaiting validation; users confirm each client after a full reply. Recovery restores configuration and paired authentication, preserves the current model and unrelated settings such as MCP by default, and does not roll back sessions. Normal switches default to configuration only, with session continuation selected explicitly. Fixes authentication rollback when files are held open, confirmed-point loading with a damaged endpoint store, GTK window rendering and keyring compatibility. Switching, recovery and demonstration are built into one production executable; recovery uses `--recovery`, without separate rescue ZIPs. The Chinese product name is “GPT中转接力” and the English name is “GPTRelay”, including Windows/Ubuntu executable names. This revision has no macOS installer; a new Mac build, signing and notarization are required. Available online assets depend on the release's actual files.
+Latest Windows/Ubuntu recovery revision: adds “恢复 / 确认可用…” and restoration to the latest explicitly confirmed destination. Switches are initially awaiting validation; users confirm each client after a full reply. Recovery restores configuration and paired authentication, preserves the current model and unrelated settings such as MCP by default, and does not roll back sessions. Normal switches default to configuration only, with session continuation selected explicitly. Fixes authentication rollback when files are held open, confirmed-point loading with a damaged endpoint store, GTK window rendering and keyring compatibility. Switching, recovery and demonstration are built into one production executable; recovery uses `--recovery`, without separate rescue ZIPs. The Chinese product name is “GPT中转接力” and the English name is “GPTRelay”, including Windows/Ubuntu executable names. This release also includes four signed and notarized macOS Universal installers; minimum target OS versions still need runtime verification. Available online assets depend on the release's actual files.
 
-Windows／Ubuntu 本地修订包：将固定欧迈接口更新为 `https://api-cdn.omymodel.com/v1`，并在条目上加入通过系统默认浏览器访问 `https://api-cdn.omymodel.com` 的图标。点击访问不会切换接口。兼容读取旧固定接口库，保留密钥和订阅资料；已启用旧地址须确认切换后更新，自定义旧域名接口保持原样。macOS 本轮待重新构建、签名和公证。线上可下载文件以发行版实际附件为准。
+Windows／Ubuntu 本地修订包：将固定欧迈接口更新为 `https://api-cdn.omymodel.com/v1`，并在条目上加入通过系统默认浏览器访问 `https://api-cdn.omymodel.com` 的图标。点击访问不会切换接口。兼容读取旧固定接口库，保留密钥和订阅资料；已启用旧地址须确认切换后更新，自定义旧域名接口保持原样。四份 macOS Universal 安装文件已完成签名和公证；最低目标系统版本仍待实机验证。线上可下载文件以发行版实际附件为准。
 
-Windows/Ubuntu local revision: update the fixed provider endpoint to `https://api-cdn.omymodel.com/v1` and add a visit icon that opens `https://api-cdn.omymodel.com` in the system default browser without switching endpoints. Old fixed-entry stores retain their saved keys and subscription credentials. Updating an active old address requires a confirmed switch; user-added old-domain endpoints remain unchanged. A new macOS build, signing and notarization remain pending. Available online downloads depend on the actual release attachments.
+Windows/Ubuntu local revision: update the fixed provider endpoint to `https://api-cdn.omymodel.com/v1` and add a visit icon that opens `https://api-cdn.omymodel.com` in the system default browser without switching endpoints. Old fixed-entry stores retain their saved keys and subscription credentials. Updating an active old address requires a confirmed switch; user-added old-domain endpoints remain unchanged. The four macOS Universal installers are signed and notarized; minimum target OS versions still require runtime verification. Available online downloads depend on the actual release attachments.
 
-分发资料调整：运行截图改为透明圆角；国内版保留中文文件名，GitHub 通过完整中文附件标签和独立校验清单对应其规范化下载名。授权文件统一命名为 `LICENSE`；Windows、Ubuntu ZIP 使用 `GPTRelay/` 安装目录，其下仅有运行程序和 `LICENSE` 两个文件，软件使用授权、第三方声明和完整第三方许可均汇总到包内 `LICENSE`，无需另行下载授权文件。macOS 历史包不纳入本轮最新发布集。
+分发资料调整：运行截图改为透明圆角；国内版保留中文文件名，GitHub 通过完整中文附件标签和独立校验清单对应其规范化下载名。授权文件统一命名为 `LICENSE`；Windows、Ubuntu ZIP 使用 `GPTRelay/` 安装目录，其下仅有运行程序和 `LICENSE` 两个文件，软件使用授权、第三方声明和完整第三方许可均汇总到包内 `LICENSE`，无需另行下载授权文件。最新 macOS 安装包也加入当前发布集。
 
-Distribution updates: screenshots use transparent rounded corners; domestic files retain Chinese names, with full Chinese GitHub asset labels and a separate checksum list for normalized download names. The license filename is now `LICENSE`. Each Windows and Ubuntu ZIP uses a `GPTRelay/` installation directory with exactly two files: the executable and `LICENSE`, which combines the software's usage terms, third-party notices and complete third-party license texts. No separate license download is needed. Historical macOS packages are excluded from the latest release set.
+Distribution updates: screenshots use transparent rounded corners; domestic files retain Chinese names, with full Chinese GitHub asset labels and a separate checksum list for normalized download names. The license filename is now `LICENSE`. Each Windows and Ubuntu ZIP uses a `GPTRelay/` installation directory with exactly two files: the executable and `LICENSE`, which combines the software's usage terms, third-party notices and complete third-party license texts. No separate license download is needed. The latest macOS installers are part of the current release set.
 
 公开发行基线。提供订阅与兼容接口切换、批量或单条本地会话接力、只切配置、本机凭据保护和中断恢复。此处记录当前公开版本，不推断此前私有版本的逐项变更。
 
 Public distribution baseline: subscription/compatible-endpoint switching, batch or individual local-session relay, configuration-only switching, local credential protection, and interrupted-switch recovery. This records the current public version without inferring changes from earlier private builds.
 
-macOS 本轮安装包待重新构建、签名、公证和实机验证。
+macOS 四份 Universal 安装文件已完成签名和公证；最低目标系统版本仍待对应系统实机验证。
 
-The macOS installers for this revision await a new build, signing, notarization and runtime verification.
+The four macOS Universal installers are signed and notarized; minimum target OS versions still require runtime verification.
 
 平台安装包以发行版实际附件为准。各平台使用及验证限制见[中文使用指南](docs/USER_GUIDE.zh-CN.md)和 [English guide](docs/USER_GUIDE.en.md)。
 

@@ -28,14 +28,14 @@
 | --- | --- | --- |
 | Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
-| macOS Universal | 待在 Mac 上重建、签名和公证 | 本轮不提供 |
+| macOS Universal | `GPT中转接力-macos-universal.dmg`／`.zip` | `GPTRelay-macos-universal.dmg`／`.zip` |
 
 国内版发行文件和包内程序保留中文名称，英文产品名为 `GPTRelay`。Windows、Ubuntu ZIP 均使用英文 `GPTRelay/` 顶层目录，其下恰好包含运行程序和 `LICENSE` 两个文件；授权文件汇总软件使用授权、第三方声明及完整许可，请完整解压并一并保留。使用说明在本仓库中维护。
 
-Windows／Ubuntu 每个包只有一个正式程序，切换、恢复和演示全部内置。主界面无法打开时，对同一个程序使用 `--recovery`，无需另装工具；使用方式见[恢复说明](docs/USER_GUIDE.zh-CN.md#切换中断与恢复)。国内程序名为 `GPT中转接力.exe`／`GPT中转接力`，海外为 `GPTRelay.exe`／`GPTRelay`。macOS 源码已同步名称；本轮不提供 macOS 安装包，须在 Mac 上重新构建、签名和公证后发布。
+Windows／Ubuntu 每个包只有一个正式程序，切换、恢复和演示全部内置。主界面无法打开时，对同一个程序使用 `--recovery`，无需另装工具；使用方式见[恢复说明](docs/USER_GUIDE.zh-CN.md#切换中断与恢复)。国内程序名为 `GPT中转接力.exe`／`GPT中转接力`，海外为 `GPTRelay.exe`／`GPTRelay`。macOS 源码与国内、海外通用安装包使用相应地区的应用名称。
 
 <!-- MACOS_STATUS_START -->
-本轮未提供 macOS 安装包。统一命名后的 macOS 版本须在 Mac 上重新构建、签名及公证后发布。
+macOS 国内版和海外版构建均已完成 Developer ID 签名和 Apple 公证。应用与 DMG 已附加公证票据，并通过 Gatekeeper 验证，ZIP 内含已附加票据的应用。可下载文件以各平台发行版的实际附件为准。
 <!-- MACOS_STATUS_END -->
 
 Windows 系统目标为 Windows 10 及以上 x64。Ubuntu 需要 GTK 3、libsecret-tools 和已解锁的系统密钥环。macOS 为 Intel 与 Apple Silicon 通用应用，构建目标分别为 macOS 10.12 和 11.0，最低版本仍待对应系统实机验证。安装步骤和限制见[使用指南](docs/USER_GUIDE.zh-CN.md#下载安装)。

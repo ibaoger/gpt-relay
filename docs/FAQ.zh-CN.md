@@ -54,7 +54,7 @@ Windows／Ubuntu 最新修订只在本地检查配置，不自动请求模型。
 
 ## 主程序打不开时怎样恢复？
 
-Windows／Ubuntu 对同一个正式程序加 `--recovery` 即可打开内置恢复，如 `.\GPT中转接力.exe --recovery` 或 `./GPTRelay --recovery`，无需另装工具。加 `--status` 查询状态；还原动作默认预览，显式 `--yes` 才写入。原用户、原数据目录及原系统密钥仍须可用。目录参数和示例见[恢复说明](USER_GUIDE.zh-CN.md#主程序无法启动)。macOS 本轮不提供安装包，不根据源码更新推定已完成实机验证。
+Windows／Ubuntu 对同一个正式程序加 `--recovery` 即可打开内置恢复，如 `.\GPT中转接力.exe --recovery` 或 `./GPTRelay --recovery`，无需另装工具。加 `--status` 查询状态；还原动作默认预览，显式 `--yes` 才写入。原用户、原数据目录及原系统密钥仍须可用。目录参数和示例见[恢复说明](USER_GUIDE.zh-CN.md#主程序无法启动)。macOS Universal 安装包已签名和公证；最低系统版本仍需对应设备实机验证。
 
 ## 本地数据和密钥会上传吗？
 

@@ -54,7 +54,7 @@ The latest Windows/Ubuntu revision checks local files without requesting a model
 
 ## How can I recover if the main app will not open?
 
-For Windows and Ubuntu, run the same production executable with `--recovery`, such as `.\GPTRelay.exe --recovery` or `./GPTRelay --recovery`. No extra tool is needed. Add `--status` to query; restore actions preview by default and write only with `--yes`. The original user, data directory and system encryption key are still required. See [arguments and examples](USER_GUIDE.en.md#when-the-main-application-cannot-start). No macOS installer is included in this revision; source changes alone do not establish runtime compatibility.
+For Windows and Ubuntu, run the same production executable with `--recovery`, such as `.\GPTRelay.exe --recovery` or `./GPTRelay --recovery`. No extra tool is needed. Add `--status` to query; restore actions preview by default and write only with `--yes`. The original user, data directory and system encryption key are still required. See [arguments and examples](USER_GUIDE.en.md#when-the-main-application-cannot-start). macOS Universal installers are signed and notarized; minimum target OS support still needs runtime verification.
 
 ## Are local data and keys uploaded?
 
