@@ -18,7 +18,7 @@
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
 | macOS Universal | `GPT中转接力-macos-universal.dmg`／`.zip` | `GPTRelay-macos-universal.dmg`／`.zip` |
 
-国内版文件和程序保留中文名称，英文名称为 `GPTRelay`。Windows、Ubuntu 每个 ZIP 的 `GPTRelay/` 目录下恰好有运行程序和 `LICENSE` 两个文件；授权文件汇总软件授权、第三方声明和完整第三方许可。完整解压并保留该英文目录及两个文件，无需另下授权附件。使用指南在本仓库中阅读。
+国内版文件和程序保留中文名称，英文名称为 `GPTRelay`。Windows、Ubuntu 每个 ZIP 的 `GPTRelay/` 目录下只包含一个正式运行程序。请完整解压，并同时下载和保留发行版随附的无扩展名 `LICENSE` 和 `THIRD_PARTY_LICENSES` 许可附件。使用指南在本仓库中阅读。
 
 本地及 Gitee 原文件名使用 `SHA256SUMS.txt` 校验。GitHub 可能规范化中文下载名，其附件标签保留完整中文名称；从 GitHub 下载请使用 `SHA256SUMS-GITHUB.txt`，并核对发行说明中的名称映射。
 

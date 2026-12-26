@@ -18,7 +18,7 @@ Download the appropriate package from this repository's Releases page and fully 
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
 | macOS Universal | New build, signing and notarization pending | Not included |
 
-Domestic files and applications retain their Chinese names. The English name is `GPTRelay`. Each Windows and Ubuntu ZIP contains a `GPTRelay/` directory with exactly two files: the executable and `LICENSE`. The license combines the software terms, third-party notices and complete license texts. Keep the directory and both files together; no separate license download is needed.
+Domestic files and applications retain their Chinese names. The English name is `GPTRelay`. Each Windows and Ubuntu ZIP contains a `GPTRelay/` directory with only one production executable. Extract the complete directory, and download and retain the accompanying standalone `LICENSE` and `THIRD_PARTY_LICENSES` release attachments, both without filename extensions.
 
 Use `SHA256SUMS.txt` for original local and Gitee filenames. GitHub may normalize Chinese download filenames while asset labels show the complete Chinese names. For GitHub downloads, use `SHA256SUMS-GITHUB.txt` and check the mapping in the release notes.
 
