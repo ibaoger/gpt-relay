@@ -30,7 +30,7 @@
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
 | macOS Universal | `GPT中转接力-macos-universal.dmg`／`.zip` | `GPTRelay-macos-universal.dmg`／`.zip` |
 
-国内版发行文件和包内程序保留中文名称，英文产品名为 `GPTRelay`。Windows、Ubuntu ZIP 均使用英文 `GPTRelay/` 顶层目录，其下恰好包含运行程序和 `LICENSE` 两个文件；授权文件汇总软件使用授权、第三方声明及完整许可，请完整解压并一并保留。使用说明在本仓库中维护。
+国内版发行文件和包内程序保留中文名称，英文产品名为 `GPTRelay`。Windows、Ubuntu ZIP 均使用英文 `GPTRelay/` 顶层目录，其下恰好包含运行程序和 `LICENSE` 两个文件；授权文件汇总软件使用授权、第三方声明及完整许可，请完整解压并一并保留。发行附件另提供无扩展名的 `LICENSE` 和 `THIRD_PARTY_LICENSES` 许可文件。使用说明在本仓库中维护。
 
 Windows／Ubuntu 每个包只有一个正式程序，切换、恢复和演示全部内置。主界面无法打开时，对同一个程序使用 `--recovery`，无需另装工具；使用方式见[恢复说明](docs/USER_GUIDE.zh-CN.md#切换中断与恢复)。国内程序名为 `GPT中转接力.exe`／`GPT中转接力`，海外为 `GPTRelay.exe`／`GPTRelay`。macOS 源码与国内、海外通用安装包使用相应地区的应用名称。
 

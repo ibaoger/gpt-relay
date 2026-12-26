@@ -30,7 +30,7 @@ Download the appropriate release attachment and fully extract each ZIP and open 
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
 | macOS Universal | Rebuild, signing and notarization pending | Not included in this revision |
 
-Domestic release files and applications retain their Chinese names. The English product name is `GPTRelay`. Each Windows and Ubuntu ZIP uses a `GPTRelay/` top-level directory containing exactly two files: the executable and `LICENSE`. The license combines the software terms, third-party notices and complete license texts. Keep both files together. User documentation is maintained in this repository.
+Domestic release files and applications retain their Chinese names. The English product name is `GPTRelay`. Each Windows and Ubuntu ZIP uses a `GPTRelay/` top-level directory containing exactly two files: the executable and `LICENSE`. The license combines the software terms, third-party notices and complete license texts. Keep both files together. The release also provides standalone `LICENSE` and `THIRD_PARTY_LICENSES` attachments, both without filename extensions. User documentation is maintained in this repository.
 
 Each Windows/Ubuntu package contains one production executable with switching, recovery and demonstration built in. If the main interface cannot open, run the same executable with `--recovery`; no extra tool is required. See [recovery instructions](docs/USER_GUIDE.en.md#interrupted-switching-and-recovery). International executables are `GPTRelay.exe` and `GPTRelay`; domestic executables are `GPT中转接力.exe` and `GPT中转接力`. The macOS source and universal installers use the app names for their respective regions.
 
