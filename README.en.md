@@ -26,7 +26,7 @@ No account, subscription, or API credits are included.
 
 ## v1.1.5 packages
 
-The Windows and Ubuntu packages are in local preparation. They have not been uploaded. See the actual attachments on [GitHub Releases](https://github.com/ibaoger/gpt-relay/releases) or [Gitee Releases](https://gitee.com/ibaoger/gpt-relay/releases) for publicly available versions.
+Download the Windows and Ubuntu v1.1.5 packages from [GitHub Releases](https://github.com/ibaoger/gpt-relay/releases) or [Gitee Releases](https://gitee.com/ibaoger/gpt-relay/releases) .
 
 The editions have the same features and differ in filenames and initial language. Extract the ZIP and open the `GPTRelay/` directory. Automatically generated “Source code” archives contain only the public repository materials.
 
@@ -58,9 +58,9 @@ If you only use the signed-in ChatGPT desktop app, you do not need to install Co
 
 ## Interface reference
 
-![GPTRelay v1.1.5 in English, Ubuntu demo mode](assets/screenshots/ubuntu-en.png)
+![GPTRelay v1.1.5 Windows, English](assets/screenshots/windows-en.png)
 
-[Windows archive screenshot](assets/screenshots/windows.png) · [macOS archive screenshot](assets/screenshots/macos.png). These earlier screens show the built-in endpoint and contact details. See [First use](docs/USER_GUIDE.en.md#first-use) for v1.1.5.
+![GPTRelay v1.1.5 Windows, Chinese](assets/screenshots/windows-cn.png)
 
 ## Scope and data
 

@@ -26,7 +26,7 @@
 
 ## v1.1.5 安装包
 
-目前仅在本地准备 Windows 和 Ubuntu 安装包，尚未上传。公开下载请以 [GitHub 发行版](https://github.com/ibaoger/gpt-relay/releases) 或 [Gitee 发行版](https://gitee.com/ibaoger/gpt-relay/releases) 的实际附件为准。
+Windows 和 Ubuntu v1.1.5 安装包见 [GitHub 发行版](https://github.com/ibaoger/gpt-relay/releases) 或 [Gitee 发行版](https://gitee.com/ibaoger/gpt-relay/releases) 的实际附件为准。
 
 两版功能相同，文件名与默认界面语言不同。请完整解压 ZIP，进入 `GPTRelay/` 目录运行。仓库自动生成的 “Source code” 压缩包只包含公开资料。
 
@@ -58,9 +58,9 @@ Windows 系统目标为 Windows 10 及以上 x64。Ubuntu 需要 GTK 3、libsecr
 
 ## 界面参考
 
-![v1.1.5 中文界面，Ubuntu 演示模式](assets/screenshots/ubuntu-zh-CN.png)
+![v1.1.5 Windows 中文界面](assets/screenshots/windows-cn.png)
 
-[Windows 历史截图](assets/screenshots/windows.png) · [macOS 历史截图](assets/screenshots/macos.png)。旧截图中的联系方式已移至本页顶部，固定条目从第 10 天开始显示，当前操作见[使用指南](docs/USER_GUIDE.zh-CN.md#第一次使用)。
+![v1.1.5 Windows English 界面](assets/screenshots/windows-en.png)
 
 ## 使用范围与数据
 

@@ -14,8 +14,8 @@
 !licenses/*.txt
 !assets/
 !assets/screenshots/
-!assets/screenshots/windows.png
-!assets/screenshots/macos.png
+!assets/screenshots/windows-cn.png
+!assets/screenshots/windows-en.png
 !assets/screenshots/ubuntu-en.png
 !assets/screenshots/ubuntu-zh-CN.png
 !.github/
