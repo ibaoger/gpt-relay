@@ -2,23 +2,22 @@
 
 [English](USER_GUIDE.en.md) · [常见问题](FAQ.zh-CN.md) · [隐私与本地数据](PRIVACY.md) · [首页](../README.md)
 
-适用于 V1.1.4。GPT中转接力（GPTRelay）用于在 ChatGPT 桌面端的本地 Codex 功能、Codex CLI 的订阅登录与多个中转接口之间切换，并为兼容的本地会话接续可读上下文。它不适用于普通网页聊天的账号切换。
+适用于 Windows／Ubuntu v1.1.5。GPT中转接力（GPTRelay）用于在 ChatGPT 桌面端的本地 Codex 功能、Codex CLI 的订阅登录与多个中转接口之间切换，并为兼容的本地会话接续可读上下文。它不适用于普通网页聊天的账号切换。
 
 软件闭源并免费提供使用；ChatGPT 订阅、API 调用和第三方服务的费用由相应服务另行收取。
 
-下文恢复入口及“默认只切配置”适用于本轮 Windows／Ubuntu 修订。本发行版另提供已签名、公证的 macOS Universal DMG／ZIP；最低系统版本和对应 macOS 实机兼容性仍待验证。
+本版正在本地准备，尚未上传。公开下载请以 [GitHub](https://github.com/ibaoger/gpt-relay/releases) 或 [Gitee](https://gitee.com/ibaoger/gpt-relay/releases) 已列出的版本和附件为准。
 
 ## 下载安装
 
-从本仓库的 Releases／发行版下载对应平台的文件，完整解压 ZIP，进入 `GPTRelay/` 目录后运行。国内版与海外版使用不同文件名，功能相同。
+请完整解压 ZIP，进入 `GPTRelay/` 目录后运行。国内版与海外版使用不同文件名和默认语言，两版功能相同。
 
 | 平台 | 国内版 | 海外版 |
 | --- | --- | --- |
 | Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
-| macOS Universal | `GPT中转接力-macos-universal.dmg`／`.zip` | `GPTRelay-macos-universal.dmg`／`.zip` |
 
-国内版文件和程序保留中文名称，英文名称为 `GPTRelay`。Windows、Ubuntu 每个 ZIP 的 `GPTRelay/` 目录下只包含一个正式运行程序。请完整解压，并同时下载和保留发行版随附的无扩展名 `LICENSE` 和 `THIRD_PARTY_LICENSES` 许可附件。使用指南在本仓库中阅读。
+每个安装包只有两个文件，即 `GPTRelay/` 下的主程序和 `LICENSE`。第三方声明和完整许可另以独立附件 `THIRD_PARTY_LICENSES` 提供，请随程序保留。
 
 本地及 Gitee 原文件名使用 `SHA256SUMS.txt` 校验。GitHub 可能规范化中文下载名，其附件标签保留完整中文名称；从 GitHub 下载请使用 `SHA256SUMS-GITHUB.txt`，并核对发行说明中的名称映射。
 
@@ -43,12 +42,12 @@ chmod +x GPT中转接力
 
 ### macOS
 
-国内 DMG／ZIP 内含 `GPT中转接力.app`，海外版内含 `GPTRelay.app`。将对应应用拖入 Applications；菜单和界面分别显示“GPT中转接力”或“GPTRelay”。两版 Universal 应用均已完成 Developer ID 签名和 Apple 公证；最低系统版本及所有运行行为仍须在对应 Mac 实机验证。
+v1.1.5 暂未提供 macOS 安装包。v1.1.4 的已公证应用保留原界面和文档，下文的新界面说明不适用于这些历史构建。
 
 ## 第一次使用
 
 1. 打开软件，核对当前配置。仅安装 ChatGPT 桌面端且已用订阅账号登录时，无需额外安装 Codex CLI 或手工补写配置。
-2. 填写目标接口的密钥，或新增自己的接口。固定的“欧迈平台”地址为 `https://api-cdn.omymodel.com/v1`；其名称、地址和位置不可更改，不能删除，但可以填写或更换自己的密钥。点击条目右侧的访问图标，会通过系统默认浏览器打开 `https://api-cdn.omymodel.com`，不会选中或切换接口。其他接口可新增、编辑和删除，当前启用的接口不能删除。
+2. 选择“新增接口”，填写名称、接口地址和自己的 API Key。首次启动为第 0 天。第 0–9 天隐藏固定的欧迈平台条目，满 10 天（240 小时）后自动显示。显示条目不会改变当前配置。点击该条目的访问图标可在默认浏览器打开[欧迈官网](https://api-cdn.omymodel.com)。用户添加的接口可编辑或删除，当前启用的接口不能删除。
 3. 选择订阅账号或目标接口。保存接口只是保存资料，尚未切换客户端配置。
 4. 等待所有相关任务结束，退出共用该配置目录的 ChatGPT 桌面端、Codex CLI 及其运行中的任务，然后点击“应用切换”。
 5. 核对下面的会话范围和预览，再确认切换。
@@ -56,7 +55,13 @@ chmod +x GPT中转接力
 
 显式使用其他提供方或其他凭据存储方式的配置可能停止处理；请保留提示，先核对配置和兼容范围。切换会调整登录方式、提供方和接口地址，其他模型、插件、MCP 等无关设置会保留。
 
-旧接口库中的欧迈固定条目会兼容读取，保留已保存的密钥和订阅资料。如果当前仍启用旧地址 `https://api.omymodel.net/v1`，读取和预览不会改写客户端配置；需选择欧迈平台并确认“应用切换”后才会更新到新地址。用户自行添加的旧域名接口不自动替换。
+## 语言和项目仓库
+
+国内版首次默认中文，海外版首次默认 English。主窗口空闲时点左下角的 **English** 或 **中文**，界面立即切换。正常模式会把选择写入[数据目录](PRIVACY.md)的 `language` 文件（`zh` 或 `en`），共用该目录的版本下次启动时沿用。`--demo` 仅在本次演示中生效。切换语言不会改动接口名称、地址和会话内容。
+
+底部右侧“项目仓库”的图标分别通过系统默认浏览器打开 [GitHub](https://github.com/ibaoger/gpt-relay) 和 [Gitee](https://gitee.com/ibaoger/gpt-relay)，不会应用切换。联系方式见[首页](../README.md)顶部。
+
+“不联网 · 零风险 · GPT套餐和中转站之间无缝继续会话”是产品标语。应用切换可能改写本地配置与所选会话，重开客户端后，目标服务可能收到保留的历史。请先核对接口地址和会话范围。
 
 ## 选择会话范围
 

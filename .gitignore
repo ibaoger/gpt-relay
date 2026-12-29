@@ -16,6 +16,8 @@
 !assets/screenshots/
 !assets/screenshots/windows.png
 !assets/screenshots/macos.png
+!assets/screenshots/ubuntu-en.png
+!assets/screenshots/ubuntu-zh-CN.png
 !.github/
 !.github/ISSUE_TEMPLATE/
 !.github/ISSUE_TEMPLATE/*.yml

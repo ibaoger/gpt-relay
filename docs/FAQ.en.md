@@ -10,11 +10,13 @@ GPTRelay is closed source and free to use. The public repository contains produc
 
 It is a local configuration and session continuation tool. It does not call models, proxy requests, or listen on a port. After switching, the local Codex feature in the ChatGPT desktop app or Codex CLI communicates with the selected service. It does not switch ordinary browser chat accounts and is not an official OpenAI product.
 
-## Do I have to use the built-in provider?
+## Where can I change the language?
 
-You can add and use other compatible endpoints. The built-in “欧迈平台” endpoint is `https://api-cdn.omymodel.com/v1`. Its name, address, and position are fixed, and it cannot be deleted; you can enter or replace your own key. Its visit icon opens `https://api-cdn.omymodel.com` in your default browser without switching endpoints. Its presence does not include service credits. After saving an endpoint, select it and apply the switch.
+Select **中文** or **English** at the bottom left of the idle main window. The international edition starts in English and the domestic edition in Chinese. Normal mode saves your choice in the `language` file in the app data directory. Demo mode forgets it on exit. The two repository buttons at the bottom right open external websites in your default browser.
 
-Upgrading preserves the old fixed entry's saved key and subscription credentials. If the client still uses the old address, select the built-in provider and confirm the switch; opening GPTRelay alone does not replace the active configuration. User-added endpoints using the old domain remain unchanged.
+## Why is the built-in endpoint missing?
+
+The first launch starts day 0. The built-in OMyModel endpoint is hidden on days 0–9 and appears on day 10, after 240 hours. Time while the app is closed counts. Restarting, changing languages or switching editions with the same data directory preserves the original start time. Use your ChatGPT subscription or choose **Add endpoint** and enter your service URL and API key. After saving an endpoint, select it and confirm the switch.
 
 ## Do I need Codex CLI if I only use the ChatGPT desktop app?
 
@@ -26,7 +28,7 @@ Wait for tasks to finish and close every client sharing the configuration direct
 
 ## Can I switch the endpoint without processing sessions?
 
-Yes. The latest Windows/Ubuntu revision defaults to configuration only: leave “批量接力全部可用会话” (Continue all eligible sessions) unchecked and do not select a session. Select batch continuation or one session explicitly when needed, then review before confirming.
+Yes. Configuration only is the default. Leave **Relay all available sessions** unchecked and do not select a session. Choose batch relay or one session only when needed and review before confirming.
 
 ## Why are some sessions skipped?
 
@@ -50,15 +52,15 @@ Do not delete `switch.enc`, `restore.enc`, or `recovery/` directly. Keep clients
 
 ## What do “Awaiting validation” and “Restore last usable” mean?
 
-The latest Windows/Ubuntu revision checks local files without requesting a model. A switch initially shows “待验证” (Awaiting validation). After receiving a full reply in the actual client, explicitly confirm that client in “恢复 / 确认可用…”. “Restore last usable” can then use a confirmed destination; pre-change backups and the original state are not automatically considered usable. Recovery mainly restores login settings, provider, address and paired authentication, preserves the current model and unrelated settings by default, and does not scan or roll back sessions. Network, credit and account issues still require the respective service.
+The latest Windows/Ubuntu revision checks local files without requesting a model. A switch initially shows that it needs verification. After receiving a full reply in the actual client, explicitly confirm that client in **Recovery / Verify…**. “Restore last usable” can then use a confirmed destination; pre-change backups and the original state are not automatically considered usable. Recovery mainly restores login settings, provider, address and paired authentication, preserves the current model and unrelated settings by default, and does not scan or roll back sessions. Network, credit and account issues still require the respective service.
 
 ## How can I recover if the main app will not open?
 
-For Windows and Ubuntu, run the same production executable with `--recovery`, such as `.\GPTRelay.exe --recovery` or `./GPTRelay --recovery`. No extra tool is needed. Add `--status` to query; restore actions preview by default and write only with `--yes`. The original user, data directory and system encryption key are still required. See [arguments and examples](USER_GUIDE.en.md#when-the-main-application-cannot-start). macOS Universal installers are signed and notarized; minimum target OS support still needs runtime verification.
+For Windows and Ubuntu, run the same production executable with `--recovery`, such as `.\GPTRelay.exe --recovery` or `./GPTRelay --recovery`. No extra tool is needed. Add `--status` to query; restore actions preview by default and write only with `--yes`. The original user, data directory and system encryption key are still required. See [arguments and examples](USER_GUIDE.en.md#when-the-main-application-cannot-start).
 
 ## Are local data and keys uploaded?
 
-GPTRelay has no telemetry, connectivity checks, or automatic updates, and does not make model requests. Keys and recent subscription credentials are protected using local credential mechanisms. The active `auth.json` and session backups are still plaintext files restricted by local user permissions. When you resume a conversation, the client may send retained history, tool results, and images to the selected service. See [Privacy and local data](PRIVACY.md).
+The “zero risk” footer is a slogan. Check your destination and selected sessions and keep backups. GPTRelay has no telemetry, connectivity checks, or automatic updates, and does not make model requests. Keys and recent subscription credentials are protected using local credential mechanisms. The active `auth.json` and session backups are still plaintext files restricted by local user permissions. When you resume a conversation, the client may send retained history, tool results, and images to the selected service. See [Privacy and local data](PRIVACY.md).
 
 ## Does local recovery guarantee that an account or endpoint works?
 

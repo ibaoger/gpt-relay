@@ -2,13 +2,13 @@
 
 [中文使用指南](USER_GUIDE.zh-CN.md) · [English user guide](USER_GUIDE.en.md) · [首页 / Home](../README.md)
 
-适用于 V1.1.4。以下说明描述软件当前的数据处理行为。
+适用于 Windows／Ubuntu v1.1.5。
 
-新增的恢复点与主程序内置 `--recovery` 说明适用于本轮 Windows／Ubuntu 修订；切换与恢复使用同一个程序，不另行分发救援工具。本发行版也提供已签名、公证的 macOS Universal 安装包；最低系统版本和实机兼容性仍待验证。
+切换、接力与恢复均在同一主程序内，使用 `--recovery` 可直接进入恢复模式。macOS v1.1.4 的签名与公证记录仅适用于原版本。
 
 ## 软件自身的网络行为
 
-GPT中转接力不调用模型、不代理请求、不监听端口，没有统计上报、联网检测或自动更新。内置接口地址的存在，不表示软件会向该地址自动发送请求。
+GPT中转接力在本机处理配置与会话，不调用模型、不代理请求、不监听端口，没有统计上报、联网检测或自动更新。右下角“项目仓库”图标在点击后将公开仓库地址交给系统默认浏览器，浏览器会访问 GitHub 或 Gitee。底部的“零风险”是产品标语。切换会修改本地文件，请先核对目标和范围。
 
 切换后重新打开客户端并继续对话时，客户端会与所选服务通信，目标服务可能收到保留的会话历史、工具参数与结果、可用内嵌图片及客户端自行附加的信息。数据范围取决于所选会话、客户端和服务行为。确认切换前请核对目标地址与会话范围。远程 HTTP 会触发明文传输提示；是否使用该接口由用户选择。
 
@@ -33,7 +33,9 @@ GPT中转接力不调用模型、不代理请求、不监听端口，没有统�
 | macOS | `~/Library/Application Support/GPTRelay` |
 | Linux | `$XDG_CONFIG_HOME/GPTRelay`，未设置时为 `~/.config/GPTRelay` |
 
-可用 `--data-dir` 指定其他私有数据目录。
+可用 `--data-dir` 指定其他私有数据目录。 `language` 是本地界面偏好文件，只保存语言代号 `zh` 或 `en`，不含密钥或会话。使用同一目录的两个地区版本共享这一选择。`--demo` 不保存语言偏好。
+
+`first-launch` 只记录首次打开正式主窗口或恢复窗口时的 UTC 时间。软件按本地时钟计算是否已满 240 小时，同一数据目录共享记录。演示模式和命令行查询不启动计时。显示欧迈平台条目不会联网。点击该条目的官网图标后，系统浏览器会访问 https://api-cdn.omymodel.com 。
 
 ## 凭据保护与保留
 
@@ -58,13 +60,13 @@ GitHub 和 Gitee 的公开 Issues、附件及截图会被其他人查看。请�
 
 ## English
 
-For V1.1.4. This document describes the application's current data handling.
+For Windows and Ubuntu v1.1.5.
 
-The new recovery-point and built-in `--recovery` descriptions apply to this Windows/Ubuntu revision. Switching and recovery use the same executable, without a separate rescue tool. This release also includes signed and notarized macOS Universal installers; minimum target OS support and runtime compatibility still need testing.
+Switching, relay and recovery are built into the same executable. Use `--recovery` to open recovery directly. The previous macOS signing and notarization records apply only to v1.1.4.
 
 ### Network behavior
 
-GPTRelay does not call models, proxy requests, or listen on a port. It has no telemetry, connectivity checks, or automatic updates. A built-in endpoint address does not mean that GPTRelay sends requests to it automatically.
+GPTRelay processes configuration and sessions locally. It does not call models, proxy requests or listen on a port. It has no telemetry, connectivity checks or automatic updates. Clicking a **Repositories** icon passes the public project URL to the default browser, which contacts GitHub or Gitee. The “zero risk” footer is a slogan. Switching changes local files, so review the destination and scope first.
 
 When you reopen a client and resume a conversation after switching, the client communicates with the selected service. That service may receive retained conversation history, tool arguments and results, available embedded images, and information attached by the client. The scope depends on the selected sessions, client, and service. Review the destination and session scope before confirming. Remote HTTP endpoints trigger a plaintext transport warning; choosing to use such an endpoint is the user's decision.
 
@@ -89,7 +91,9 @@ Default private application data locations use the English name below. Old-name 
 | macOS | `~/Library/Application Support/GPTRelay` |
 | Linux | `$XDG_CONFIG_HOME/GPTRelay`, or `~/.config/GPTRelay` when unset |
 
-Use `--data-dir` to select another private data directory.
+Use `--data-dir` to select another private data directory. The local `language` preference file stores only `zh` or `en` and contains no keys or session data. The two editions share this preference when they share the same directory. Demo mode does not save language preferences.
+
+`first-launch` stores only the UTC time when you first open the main or recovery window outside demo mode. Both editions use the local clock and the same timestamp if they share a data directory. Demo mode and CLI queries do not start the timer. Showing OMyModel after 240 hours requires no network access. Clicking its website icon opens https://api-cdn.omymodel.com in your browser.
 
 ### Credential protection and retention
 
