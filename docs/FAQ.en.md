@@ -14,10 +14,6 @@ It is a local configuration and session continuation tool. It does not call mode
 
 Select **中文** or **English** at the bottom left of the idle main window. The international edition starts in English and the domestic edition in Chinese. Normal mode saves your choice in the `language` file in the app data directory. Demo mode forgets it on exit. The two repository buttons at the bottom right open external websites in your default browser.
 
-## Why is the built-in endpoint missing?
-
-The first launch starts day 0. The built-in OMyModel endpoint is hidden on days 0–9 and appears on day 10, after 240 hours. Time while the app is closed counts. Restarting, changing languages or switching editions with the same data directory preserves the original start time. Use your ChatGPT subscription or choose **Add endpoint** and enter your service URL and API key. After saving an endpoint, select it and confirm the switch.
-
 ## Do I need Codex CLI if I only use the ChatGPT desktop app?
 
 You do not need to install the CLI just for this tool. With complete local subscription credentials, GPTRelay can recognize desktop configurations that omit some login settings. Configurations explicitly selecting another provider or credential store may be rejected.

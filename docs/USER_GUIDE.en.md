@@ -47,7 +47,7 @@ macOS v1.1.5 provides signed and notarized Universal DMG and ZIP packages.
 ## First use
 
 1. Open GPTRelay and review the detected configuration. If the ChatGPT desktop app is already signed in with a subscription account, you do not need to install Codex CLI or manually fill in missing configuration settings.
-2. Choose **Add endpoint**, enter a name, base URL and your own API key, then save. The first launch starts day 0. The built-in OMyModel endpoint is hidden on days 0–9 and appears on day 10, after 240 hours. Its appearance leaves your current configuration unchanged. Click its website icon to open the [OMyModel site](https://api-cdn.omymodel.com) in your default browser. You can edit or delete custom endpoints, except that you cannot delete the active endpoint.
+2. Choose **Add endpoint**, enter a name, base URL and your own API key, then save. Click its website icon to open the [OMyModel site](https://api-cdn.omymodel.com) in your default browser. You can edit or delete custom endpoints, except that you cannot delete the active endpoint.
 3. Select a subscription account or endpoint. Saving an endpoint only saves its details; it does not apply a switch.
 4. Wait for tasks to finish. Exit all instances of ChatGPT Desktop and Codex CLI sharing the configuration directory before applying the switch.
 5. Review the session scope and preview below, then confirm.

@@ -21,7 +21,6 @@ No account, subscription, or API credits are included.
 ## What's new in v1.1.5
 
 - The international edition starts in English and the domestic edition in Chinese. Select **中文** or **English** at the bottom left to switch. Normal mode remembers your choice.
-- The first launch starts day 0. The built-in OMyModel endpoint is hidden on days 0–9 and appears on day 10, after 240 hours. Use your ChatGPT subscription or choose **Add endpoint** to set up your own service.
 - The **Repositories** icons at the bottom right open [GitHub](https://github.com/ibaoger/gpt-relay) and [Gitee](https://gitee.com/ibaoger/gpt-relay) in your default browser. Contact details are at the top of this page.
 
 ## v1.1.5 packages

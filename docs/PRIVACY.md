@@ -35,7 +35,7 @@ GPT中转接力在本机处理配置与会话，不调用模型、不代理请�
 
 可用 `--data-dir` 指定其他私有数据目录。 `language` 是本地界面偏好文件，只保存语言代号 `zh` 或 `en`，不含密钥或会话。使用同一目录的两个地区版本共享这一选择。`--demo` 不保存语言偏好。
 
-`first-launch` 只记录首次打开正式主窗口或恢复窗口时的 UTC 时间。软件按本地时钟计算是否已满 240 小时，同一数据目录共享记录。演示模式和命令行查询不启动计时。显示欧迈平台条目不会联网。点击该条目的官网图标后，系统浏览器会访问 https://api-cdn.omymodel.com 。
+`first-launch` 仅在本地保存首次打开正式窗口的时间，不包含密钥或会话。点击接口官网图标会通过系统浏览器访问相应网站。
 
 ## 凭据保护与保留
 
@@ -93,7 +93,7 @@ Default private application data locations use the English name below. Old-name 
 
 Use `--data-dir` to select another private data directory. The local `language` preference file stores only `zh` or `en` and contains no keys or session data. The two editions share this preference when they share the same directory. Demo mode does not save language preferences.
 
-`first-launch` stores only the UTC time when you first open the main or recovery window outside demo mode. Both editions use the local clock and the same timestamp if they share a data directory. Demo mode and CLI queries do not start the timer. Showing OMyModel after 240 hours requires no network access. Clicking its website icon opens https://api-cdn.omymodel.com in your browser.
+`first-launch` stores the first regular window opening time locally and contains no keys or sessions. Clicking an endpoint website icon opens the corresponding site in your browser.
 
 ### Credential protection and retention
 
