@@ -34,13 +34,14 @@ The editions have the same features and differ in filenames and initial language
 | --- | --- | --- |
 | Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
+| macOS Universal | `GPT中转接力-macos-universal.dmg` / `.zip` | `GPTRelay-macos-universal.dmg` / `.zip` |
 
 The `GPTRelay/` directory in each ZIP contains exactly two files, the application and its `LICENSE` file. Keep the separate `THIRD_PARTY_LICENSES` attachment with the app for third-party notices and license texts.
 
 The international executables are `GPTRelay.exe` and `GPTRelay`. The domestic equivalents are `GPT中转接力.exe` and `GPT中转接力`. Switching, session relay, recovery and demo mode are built in. If the main window will not open, launch the same executable with `--recovery`. See [recovery instructions](docs/USER_GUIDE.en.md#interrupted-switching-and-recovery).
 
 <!-- MACOS_STATUS_START -->
-The previous macOS signing and notarization records apply only to v1.1.4. No macOS v1.1.5 installer is included.
+Both macOS v1.1.5 Universal editions are signed and Apple notarized, available as DMG and ZIP files.
 <!-- MACOS_STATUS_END -->
 
 Windows targets Windows 10 or later on x64. Ubuntu requires GTK 3, libsecret-tools, and an unlocked system keyring. macOS uses a Universal application for Intel and Apple Silicon, targeting macOS 10.12 and 11.0 respectively. The minimum versions still require testing on the corresponding systems. See the [installation guide](docs/USER_GUIDE.en.md#download-and-install) for steps and limitations.

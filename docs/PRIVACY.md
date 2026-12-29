@@ -4,7 +4,7 @@
 
 适用于 Windows／Ubuntu v1.1.5。
 
-切换、接力与恢复均在同一主程序内，使用 `--recovery` 可直接进入恢复模式。macOS v1.1.4 的签名与公证记录仅适用于原版本。
+切换、接力与恢复均在同一主程序内，使用 `--recovery` 可直接进入恢复模式。macOS v1.1.5 安装包已完成签名与 Apple 公证。
 
 ## 软件自身的网络行为
 
@@ -62,7 +62,7 @@ GitHub 和 Gitee 的公开 Issues、附件及截图会被其他人查看。请�
 
 For Windows and Ubuntu v1.1.5.
 
-Switching, relay and recovery are built into the same executable. Use `--recovery` to open recovery directly. The previous macOS signing and notarization records apply only to v1.1.4.
+Switching, relay and recovery are built into the same executable. Use `--recovery` to open recovery directly. The macOS v1.1.5 packages are signed and Apple notarized.
 
 ### Network behavior
 

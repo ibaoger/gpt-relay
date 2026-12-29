@@ -42,7 +42,7 @@ For the domestic edition, replace only the executable name `GPTRelay` with `GPTä
 
 ### macOS
 
-No macOS installer is included in v1.1.5. The notarized v1.1.4 applications retain their previous interface and documentation.
+macOS v1.1.5 provides signed and notarized Universal DMG and ZIP packages.
 
 ## First use
 

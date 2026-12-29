@@ -34,13 +34,14 @@ Windows 和 Ubuntu v1.1.5 安装包见 [GitHub 发行版](https://github.com/iba
 | --- | --- | --- |
 | Windows x64 | `GPT中转接力-Windows-x64.zip` | `GPTRelay-Windows-x64.zip` |
 | Ubuntu x64 | `GPT中转接力-Ubuntu-x64.zip` | `GPTRelay-Ubuntu-x64.zip` |
+| macOS Universal | `GPT中转接力-macos-universal.dmg` / `.zip` | `GPTRelay-macos-universal.dmg` / `.zip` |
 
 每个 ZIP 的 `GPTRelay/` 目录下只有两个文件，即一个主程序和无扩展名的 `LICENSE`。第三方声明与许可全文由独立附件 `THIRD_PARTY_LICENSES` 提供，请随程序保留。
 
 国内版主程序为 `GPT中转接力.exe`／`GPT中转接力`，海外版为 `GPTRelay.exe`／`GPTRelay`。切换、会话接力、恢复和演示均内置。主界面无法打开时，对同一个程序使用 `--recovery`，详见[恢复说明](docs/USER_GUIDE.zh-CN.md#切换中断与恢复)。
 
 <!-- MACOS_STATUS_START -->
-macOS v1.1.4 的签名与公证记录仅适用于原版本。当前没有 v1.1.5 的 macOS 安装包。
+macOS v1.1.5 国内版与海外版 Universal 安装包均已完成签名和 Apple 公证，提供 DMG 与 ZIP。
 <!-- MACOS_STATUS_END -->
 
 Windows 系统目标为 Windows 10 及以上 x64。Ubuntu 需要 GTK 3、libsecret-tools 和已解锁的系统密钥环。macOS 为 Intel 与 Apple Silicon 通用应用，构建目标分别为 macOS 10.12 和 11.0，最低版本仍待对应系统实机验证。安装步骤和限制见[使用指南](docs/USER_GUIDE.zh-CN.md#下载安装)。

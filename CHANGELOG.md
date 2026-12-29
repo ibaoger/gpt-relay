@@ -7,14 +7,14 @@ Windows／Ubuntu
 - 增加中文与 English 即时切换。国内版首次默认中文，海外版首次默认 English，正常模式记住选择。
 - 首次启动为第 0 天。第 0–9 天隐藏固定的欧迈平台条目，满 10 天（240 小时）后自动显示。联系方式移至两份 README 顶部。底部中央更新标语，右侧提供 GitHub 和 Gitee 项目仓库链接。
 - 每个 ZIP 的 `GPTRelay/` 目录只包含主程序和 `LICENSE`。切换、接力、演示和恢复使用同一程序。第三方声明与许可另附 `THIRD_PARTY_LICENSES`。
-- 提供 Windows、Ubuntu 安装包。macOS 新版待对应签名、公证记录核验。
+- 提供 Windows、Ubuntu 和已签名、公证的 macOS Universal 安装包。
 
 Windows / Ubuntu
 
 - Switch between Chinese and English instantly. The international edition starts in English and the domestic edition in Chinese. Normal mode remembers the selection.
 - The first launch starts day 0. The built-in OMyModel endpoint is hidden on days 0–9 and appears on day 10, after 240 hours. Contact details moved to the top of both READMEs. The new footer links to GitHub and Gitee.
 - Each ZIP contains just the application and `LICENSE` under `GPTRelay/`. Switching, session relay, demo mode and recovery share one executable. Third-party notices and license texts are in the separate `THIRD_PARTY_LICENSES` attachment.
-- Windows and Ubuntu installers are provided. New macOS packages await verification against matching signing and notarization records.
+- Windows, Ubuntu and signed, notarized macOS Universal installers are provided.
 
 ## v1.1.4
 
